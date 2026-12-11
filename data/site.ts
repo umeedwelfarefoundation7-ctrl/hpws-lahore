@@ -85,7 +85,7 @@ export const site = {
   physiotherapyDoctor: {
     name: "Dr. Umar Khawaja",
     role: "Physiotherapist",
-    photo: "/doc.JPG", // add /images/physio-doctor.jpg once available
+    photo: "/doc.jpg", // add /images/physio-doctor.jpg once available
     // Paste a YouTube/Vimeo embed URL (or a profile embed) once available.
     iframeUrl: "",
   },

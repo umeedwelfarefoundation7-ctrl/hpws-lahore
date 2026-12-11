@@ -15,11 +15,11 @@ import Image from "next/image";
 // Put the image files in /public/images/physiotherapy/ (or change the paths below).
 const INSTRUCTION_PHOTOS: { src: string; caption: Localized }[] = [
   {
-    src: "/p1.JPG",
+    src: "/p1.jpg",
     caption: { en: "Instruction 1", ur: "ہدایت 1", roman: "Hidayat 1" },
   },
   {
-    src: "/p2.JPG",
+    src: "/p2.jpg",
     caption: { en: "Instruction 2", ur: "ہدایت 2", roman: "Hidayat 2" },
   },
 ];

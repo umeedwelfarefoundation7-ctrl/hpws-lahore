@@ -91,10 +91,10 @@ export default function HomeSections() {
           <Reveal delay={0.1}>
             <div className="relative aspect-[4/3] w-full overflow-hidden rounded-[var(--radius-card)]">
               <Image
-                src="/kids.JPG"
+                src="/kids.jpg"
                 alt="Healthcare support and awareness"
                 fill
-                 unoptimized={true}
+                unoptimized={true}
                 sizes="(max-width: 1024px) 100vw, 50vw"
                 className="object-cover"
               />

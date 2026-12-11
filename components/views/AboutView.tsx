@@ -128,7 +128,7 @@ const content = {
 const leaders = [
   {
     key: "director",
-    image: "/dr.JPG", // e.g. "/images/director.jpg"
+    image: "/dr.jpg", // e.g. "/images/director.jpg"
     name: {
       en: "Director Name",
       ur: "ڈائریکٹر کا نام",
@@ -153,7 +153,7 @@ const leaders = [
   },
   {
     key: "ceo",
-    image: "/ceo.JPG", // e.g. "/images/ceo.jpg"
+    image: "/ceo.jpg", // e.g. "/images/ceo.jpg"
     name: {
       en: "Malik Fareed Maqsood",
       ur: "فرید مقصود ملک",

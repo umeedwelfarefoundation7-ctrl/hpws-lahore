@@ -28,14 +28,19 @@ export default function HomeHero() {
 
   const go = useCallback(
     (next: number) => setIndex((next + slides.length) % slides.length),
-    []
+    [],
   );
 
   useEffect(() => {
     if (paused) return;
-    const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    const reduce = window.matchMedia(
+      "(prefers-reduced-motion: reduce)",
+    ).matches;
     if (reduce) return;
-    const timer = setInterval(() => setIndex((i) => (i + 1) % slides.length), 6500);
+    const timer = setInterval(
+      () => setIndex((i) => (i + 1) % slides.length),
+      6500,
+    );
     return () => clearInterval(timer);
   }, [paused]);
 
@@ -61,6 +66,7 @@ export default function HomeHero() {
           className="absolute inset-0"
         >
           <Image
+            unoptimized
             src={slide.image}
             alt=""
             fill
@@ -101,7 +107,8 @@ export default function HomeHero() {
           className="mt-8 flex flex-wrap items-center justify-center gap-3"
         >
           <Button href="/registration" size="lg">
-            {t("btn_get_support")} <ArrowRight className="h-4 w-4 rtl:rotate-180" aria-hidden="true" />
+            {t("btn_get_support")}{" "}
+            <ArrowRight className="h-4 w-4 rtl:rotate-180" aria-hidden="true" />
           </Button>
           <Button
             size="lg"
@@ -140,7 +147,9 @@ export default function HomeHero() {
             aria-label={`Go to slide ${i + 1}`}
             aria-current={i === index}
             className={`h-2.5 rounded-full transition-all ${
-              i === index ? "w-7 bg-white" : "w-2.5 bg-white/60 hover:bg-white/80"
+              i === index
+                ? "w-7 bg-white"
+                : "w-2.5 bg-white/60 hover:bg-white/80"
             }`}
           />
         ))}

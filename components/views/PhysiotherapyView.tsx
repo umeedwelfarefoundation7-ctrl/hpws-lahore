@@ -48,7 +48,7 @@ export default function PhysiotherapyView() {
                 {doc.photo ? (
                   // eslint-disable-next-line @next/next/no-img-element
                   <Image
-                    unoptimized
+                     unoptimized={true}
                     width={300}
                     height={300}
                     src={doc.photo}
@@ -92,7 +92,7 @@ export default function PhysiotherapyView() {
                 alt={pick(p.caption, lang)}
                 loading="lazy"
                 className="aspect-[4/3] w-full object-cover"
-                unoptimized
+                unoptimized={true}
                 width={300}
                 height={300}
               />

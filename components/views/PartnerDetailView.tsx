@@ -63,10 +63,11 @@ export default function PartnerDetailView({ slug }: { slug: string }) {
               <Image
                 src={partner.logo}
                 alt={partner.name}
+                
                 fill
                 sizes="64px"
                 className="object-contain p-1.5"
-                unoptimized={isRemote(partner.logo)}
+                 unoptimized={true}
               />
             ) : (
               <span aria-hidden="true">{initials}</span>

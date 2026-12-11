@@ -202,6 +202,7 @@ function LeaderMessage({
                 fill
                 sizes="(min-width: 768px) 50vw, 100vw"
                 className="object-cover"
+                unoptimized={true}
               />
             ) : (
               <div className="flex h-full w-full items-center justify-center text-crimson-700">
@@ -287,6 +288,7 @@ export default function AboutView() {
                     fill
                     sizes="(min-width: 768px) 50vw, 100vw"
                     className="object-cover"
+                    unoptimized={true}
                   />
                 ) : (
                   <div className="flex h-full w-full items-center justify-center text-crimson-700">

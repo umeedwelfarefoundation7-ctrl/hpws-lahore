@@ -66,6 +66,7 @@ export default function StoryDetailView({ slug }: { slug: string }) {
                 fill
                 sizes="(max-width: 768px) 100vw, 768px"
                 className="object-cover"
+                unoptimized={true}
               />
             </div>
           )}

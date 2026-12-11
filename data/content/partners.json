@@ -1,0 +1,115 @@
+[
+  {
+    "slug": "wfh",
+    "name": "World Federation of Hemophilia (WFH)",
+    "logo": "/wfh.webp",
+     "photo":"",
+    "tagline": {
+      "en": "A global network working for people with hemophilia and other inherited bleeding disorders",
+      "ur": "ہیموفیلیا اور دیگر موروثی خون بہنے کے امراض کے مریضوں کے لیے کام کرنے والا عالمی نیٹ ورک",
+      "roman": "Hemophilia aur deegar morusi khoon behne ke amraaz ke mareezon ke liye kaam karne wala aalmi network"
+    },
+    "description": {
+      "en": "The World Federation of Hemophilia (WFH) is an international non-profit organization that connects national hemophilia societies around the world. It works to improve diagnosis, treatment and care for people with hemophilia and other inherited bleeding disorders, and shares education and guidance with patient communities.",
+      "ur": "ورلڈ فیڈریشن آف ہیموفیلیا (WFH) ایک بین الاقوامی غیر منافع بخش تنظیم ہے جو دنیا بھر کی قومی ہیموفیلیا سوسائٹیز کو آپس میں جوڑتی ہے۔ یہ ہیموفیلیا اور دیگر موروثی خون بہنے کے امراض کے مریضوں کی تشخیص، علاج اور دیکھ بھال کو بہتر بنانے کے لیے کام کرتی ہے اور مریضوں کی برادریوں کے ساتھ تعلیم اور رہنمائی شیئر کرتی ہے۔",
+      "roman": "World Federation of Hemophilia (WFH) aik bain-ul-aqwami ghair munafa bakhsh tanzeem hai jo duniya bhar ki qaumi hemophilia societies ko aapas mein jodti hai. Yeh hemophilia aur deegar morusi khoon behne ke amraaz ke mareezon ki tashkhees, ilaaj aur dekh bhaal ko behtar banane ke liye kaam karti hai aur mareezon ki baradariyon ke saath taleem aur rehnumai share karti hai."
+    },
+    "points": [
+      {
+        "en": "Global education and guidance for patient communities",
+        "ur": "مریضوں کی برادریوں کے لیے عالمی تعلیم اور رہنمائی",
+        "roman": "Mareezon ki baradariyon ke liye aalmi taleem aur rehnumai"
+      },
+      {
+        "en": "Connects national hemophilia societies worldwide",
+        "ur": "دنیا بھر کی قومی ہیموفیلیا سوسائٹیز کو آپس میں جوڑتی ہے",
+        "roman": "Duniya bhar ki qaumi hemophilia societies ko aapas mein jodti hai"
+      },
+      {
+        "en": "Works to improve diagnosis, treatment and care",
+        "ur": "تشخیص، علاج اور دیکھ بھال کو بہتر بنانے کے لیے کام",
+        "roman": "Tashkhees, ilaaj aur dekh bhaal ko behtar banane ke liye kaam"
+      }
+    ],
+    "website": "https://wfh.org",
+    "links": [
+      {
+        "label": "WFH official website",
+        "url": "https://wfh.org"
+      }
+    ]
+  },
+  {
+    "slug": "save-one-life",
+    "name": "Save One Life",
+    "website": "https://saveonelife.net/",
+    "logo": "/save.png",
+    "photo":"",
+    "tagline": {
+      "en": "Financial support for registered patients",
+      "ur": "رجسٹرڈ مریضوں کے لیے مالی معاونت",
+      "roman": "Registered patients ke liye financial support"
+    },
+    "description": {
+      "en": "Save One Life provides financial support to registered hemophilia patients for their betterment and a better future, including help for those who wish to start a small business.",
+      "ur": "سیو ون لائف رجسٹرڈ ہیموفیلیا مریضوں کو بہتر مستقبل کے لیے مالی معاونت فراہم کرتی ہے، بشمول چھوٹا کاروبار شروع کرنے میں مدد۔",
+      "roman": "Save One Life registered hemophilia patients ko behtar mustaqbil ke liye financial support deti hai, including chhota business shuru karne mein madad."
+    },
+    "points": [
+      { "en": "Financial support to registered patients", "ur": "رجسٹرڈ مریضوں کو مالی معاونت", "roman": "Registered patients ko financial support" },
+      { "en": "Help to start a small business", "ur": "چھوٹا کاروبار شروع کرنے میں مدد", "roman": "Chhota business shuru karne mein madad" },
+      { "en": "Focus on long-term betterment", "ur": "طویل مدتی بہتری پر توجہ", "roman": "Long-term behtari par tawajjo" }
+    ]
+  },
+  {
+    "slug": "chughtai-lab",
+    "name": "Chughtai Lab",
+    "website": "https://chughtailab.com/",
+    "logo": "/lab.png",
+    "photo":"/chugtialab.JPG",
+    "tagline": {
+      "en": "Screened blood & diagnostic support",
+      "ur": "اسکرینڈ خون اور تشخیصی معاونت",
+      "roman": "Screened blood aur diagnostic support"
+    },
+    "description": {
+      "en": "Chughtai Lab coordinates with the society, provides properly screened blood, supports diagnostics, and brings its teams to blood donation camps.",
+      "ur": "چغتائی لیب سوسائٹی کے ساتھ تعاون کرتی ہے، مناسب طریقے سے اسکرین کیا گیا خون فراہم کرتی ہے اور بلڈ ڈونیشن کیمپس میں اپنی ٹیمیں بھیجتی ہے۔",
+      "roman": "Chughtai Lab society ke sath coordinate karti hai, properly screened blood faraham karti hai aur blood donation camps mein apni teams bhejti hai."
+    },
+    "points": [
+      { "en": "Provides properly screened blood", "ur": "مناسب اسکرین شدہ خون فراہم کرتی ہے", "roman": "Properly screened blood faraham karti hai" },
+      { "en": "Diagnostic and coordination support", "ur": "تشخیصی اور رابطہ کاری معاونت", "roman": "Diagnostic aur coordination support" },
+      { "en": "Teams at blood donation camps", "ur": "بلڈ ڈونیشن کیمپس میں ٹیمیں", "roman": "Blood donation camps mein teams" }
+    ]
+  },
+  {
+    "slug": "novo-nordisk",
+    "name": "Novo Nordisk / NNHF",
+    "website": "https://www.novonordisk.pk/disease-areas/haemophilia.html",
+    "logo": "/novo.png",
+    "photo":"",
+    "tagline": {
+      "en": "Haemophilia care, training & outreach",
+      "ur": "ہیموفیلیا کی دیکھ بھال، تربیت اور آؤٹ ریچ",
+      "roman": "Haemophilia care, training aur outreach"
+    },
+    "description": {
+      "en": "Novo Nordisk supports hemophilia care in Pakistan primarily through the Novo Nordisk Haemophilia Foundation (NNHF). It helped establish Pakistan's first public-sector Hemophilia Treatment Centre at The Children's Hospital, Lahore, funds medical training for doctors and nurses, supports outreach to identify and register undiagnosed patients, backs a National Women's Group for girls and women with bleeding disorders, and provides medical grants to eligible groups.",
+      "ur": "نوو نورڈسک پاکستان میں بنیادی طور پر نوو نورڈسک ہیموفیلیا فاؤنڈیشن (NNHF) کے ذریعے ہیموفیلیا کی دیکھ بھال میں معاونت کرتی ہے۔ اس نے چلڈرن ہسپتال لاہور میں پاکستان کا پہلا سرکاری ہیموفیلیا ٹریٹمنٹ سینٹر قائم کرنے میں مدد دی، ڈاکٹروں اور نرسوں کی تربیت، غیر تشخیص شدہ مریضوں کی رجسٹریشن اور نیشنل ویمنز گروپ کی حمایت کرتی ہے۔",
+      "roman": "Novo Nordisk Pakistan mein mainly Novo Nordisk Haemophilia Foundation (NNHF) ke zariye hemophilia care support karti hai. Is ne Children's Hospital Lahore mein Pakistan ka pehla public-sector Hemophilia Treatment Centre qaim karne mein madad di, doctors/nurses ki training, undiagnosed patients ki registration aur National Women's Group ko support karti hai."
+    },
+    "points": [
+      { "en": "Helped establish Pakistan's first public-sector HTC (Children's Hospital, Lahore)", "ur": "چلڈرن ہسپتال لاہور میں پہلا سرکاری ایچ ٹی سی", "roman": "Children's Hospital Lahore mein pehla public-sector HTC" },
+      { "en": "Funds medical training for doctors and nurses", "ur": "ڈاکٹروں اور نرسوں کی تربیت", "roman": "Doctors aur nurses ki training" },
+      { "en": "Outreach to identify and register patients", "ur": "مریضوں کی شناخت اور رجسٹریشن", "roman": "Patients ki shanakht aur registration" },
+      { "en": "Supports a National Women's Group", "ur": "نیشنل ویمنز گروپ کی حمایت", "roman": "National Women's Group ki support" }
+    ],
+    "links": [
+      { "label": "Novo Nordisk Pakistan — Haemophilia", "url": "https://www.novonordisk.pk/disease-areas/haemophilia.html" },
+      { "label": "Novo Nordisk Haemophilia Foundation (NNHF)", "url": "https://nnhf.org/" },
+      { "label": "Novo Nordisk (global)", "url": "https://www.novonordisk.com/" }
+    ]
+  }
+
+]

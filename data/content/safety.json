@@ -1,0 +1,45 @@
+{
+  "intro": {
+    "en": "Simple precautions help people with hemophilia stay safe and prevent avoidable bleeds.",
+    "ur": "چند آسان احتیاطی تدابیر ہیموفیلیا کے مریضوں کو محفوظ رکھنے اور بلا ضرورت خون بہنے سے بچانے میں مدد دیتی ہیں۔",
+    "roman": "Chand asaan ehtiyaati tadabeer hemophilia ke mareezon ko mehfooz rakhne mein madad deti hain."
+  },
+  "highlights": [
+    {
+      "title": { "en": "Carry a medical ID", "ur": "میڈیکل شناختی کارڈ رکھیں", "roman": "Medical ID rakhein" },
+      "desc": {
+        "en": "Always carry a hemophilia medical identification card.",
+        "ur": "ہمیشہ ہیموفیلیا کا شناختی کارڈ اپنے ساتھ رکھیں۔",
+        "roman": "Hamesha hemophilia ka medical ID card sath rakhein."
+      }
+    },
+    {
+      "title": { "en": "Injury prevention", "ur": "چوٹ سے بچاؤ", "roman": "Injury se bachao" },
+      "desc": {
+        "en": "Use appropriate protective equipment during physical activities.",
+        "ur": "جسمانی سرگرمیوں کے دوران حفاظتی سامان استعمال کریں۔",
+        "roman": "Physical activities ke doran protective equipment istemal karein."
+      }
+    },
+    {
+      "title": { "en": "Regular checkups", "ur": "باقاعدہ معائنہ", "roman": "Regular checkups" },
+      "desc": {
+        "en": "Attend regular follow-up appointments with your hemophilia specialist.",
+        "ur": "اپنے ہیموفیلیا اسپیشلسٹ سے باقاعدگی سے معائنہ کروائیں۔",
+        "roman": "Apne hemophilia specialist se regular checkup karwayein."
+      }
+    }
+  ],
+  "tipsTitle": {
+    "en": "Additional safety advice",
+    "ur": "مزید حفاظتی مشورے",
+    "roman": "Mazeed safety advice"
+  },
+  "tips": [
+    { "en": "Avoid aspirin and ibuprofen unless specifically approved by your treating doctor.", "ur": "اسپرین اور آئبوپروفین سے پرہیز کریں جب تک ڈاکٹر خاص طور پر اجازت نہ دے۔", "roman": "Aspirin aur ibuprofen se parhez karein jab tak doctor khaas tor par ijazat na de." },
+    { "en": "Inform doctors and dentists about hemophilia before any procedure.", "ur": "کسی بھی طریقہ علاج سے پہلے ڈاکٹروں اور دانتوں کے ڈاکٹر کو ہیموفیلیا کے بارے میں بتائیں۔", "roman": "Kisi bhi procedure se pehle doctors aur dentist ko hemophilia ke bare mein batayein." },
+    { "en": "Never take injections or medicines without medical advice.", "ur": "طبی مشورے کے بغیر کوئی انجیکشن یا دوا استعمال نہ کریں۔", "roman": "Medical advice ke baghair koi injection ya dawa istemal na karein." },
+    { "en": "Maintain a record of bleeding episodes and treatment.", "ur": "خون بہنے کے واقعات اور علاج کا ریکارڈ رکھیں۔", "roman": "Bleeding episodes aur treatment ka record rakhein." },
+    { "en": "Keep emergency contact details available.", "ur": "ایمرجنسی رابطہ نمبر ہر وقت دستیاب رکھیں۔", "roman": "Emergency contact numbers hamesha available rakhein." }
+  ]
+}

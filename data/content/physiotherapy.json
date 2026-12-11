@@ -1,0 +1,50 @@
+{
+  "intro": {
+    "en": "Physiotherapy is an important part of hemophilia care. It helps protect joints, improve muscle strength and maintain mobility.",
+    "ur": "فزیوتھراپی ہیموفیلیا کی دیکھ بھال کا اہم حصہ ہے۔ یہ جوڑوں کی حفاظت، پٹھوں کی طاقت اور حرکت کو برقرار رکھنے میں مدد دیتی ہے۔",
+    "roman": "Physiotherapy hemophilia care ka aham hissa hai. Ye joints ki hifazat, muscles ki taqat aur movement maintain karne mein madad deti hai."
+  },
+  "why": {
+    "title": {
+      "en": "Why is physiotherapy important?",
+      "ur": "فزیوتھراپی کیوں ضروری ہے؟",
+      "roman": "Physiotherapy kyun zaroori hai?"
+    },
+    "body": {
+      "en": "Repeated bleeding inside joints can cause inflammation, cartilage damage, stiffness and long-term joint problems. Physiotherapy helps patients maintain joint movement and muscle strength.",
+      "ur": "جوڑوں کے اندر بار بار خون جمع ہونے سے سوزش، کارٹلیج کو نقصان، اکڑاؤ اور مستقل جوڑوں کے مسائل پیدا ہو سکتے ہیں۔ فزیوتھراپی جوڑوں کی حرکت اور پٹھوں کی طاقت برقرار رکھنے میں مدد دیتی ہے۔",
+      "roman": "Joints ke andar baar baar bleeding hone se soojan, cartilage damage, stiffness aur joints ki movement mein kami ho sakti hai. Physiotherapy joints ki movement aur muscles ki taqat maintain karne mein madad deti hai."
+    }
+  },
+  "benefitsTitle": {
+    "en": "Benefits of physiotherapy",
+    "ur": "فزیوتھراپی کے فوائد",
+    "roman": "Physiotherapy ke faide"
+  },
+  "benefits": [
+    { "en": "Preventing joint stiffness and muscle weakness", "ur": "جوڑوں کی اکڑن اور پٹھوں کی کمزوری سے بچاؤ", "roman": "Joints ki stiffness aur muscle weakness se bachao" },
+    { "en": "Improving flexibility and balance", "ur": "لچک اور توازن بہتر بنانا", "roman": "Flexibility aur balance improve karna" },
+    { "en": "Maintaining normal joint movement", "ur": "جوڑوں کی عام حرکت برقرار رکھنا", "roman": "Joints ki normal movement maintain rakhna" },
+    { "en": "Supporting recovery after joint or muscle bleeds", "ur": "خون جمع ہونے کے بعد بحالی میں مدد", "roman": "Bleeding ke baad recovery mein madad" },
+    { "en": "Improving walking, movement and daily activities", "ur": "چلنے پھرنے اور روزمرہ کاموں میں آسانی", "roman": "Chalne phirne aur daily activities behtar banana" },
+    { "en": "Reducing the risk of long-term disability", "ur": "مستقل معذوری کے خطرے میں کمی", "roman": "Long-term disability ka risk kam karna" }
+  ],
+  "protectTitle": {
+    "en": "How can we protect joints?",
+    "ur": "جوڑوں کو محفوظ کیسے رکھیں؟",
+    "roman": "Joints ko protect kaise karein?"
+  },
+  "protect": [
+    { "en": "Follow a regular physiotherapy programme.", "ur": "باقاعدگی سے فزیوتھراپی کروائیں۔", "roman": "Regular physiotherapy karwayein." },
+    { "en": "Perform exercises recommended by a qualified physiotherapist.", "ur": "ماہر فزیوتھراپسٹ کی بتائی ہوئی ورزشیں کریں۔", "roman": "Physiotherapist ki recommended exercises karein." },
+    { "en": "Avoid high-impact activities that may cause injuries.", "ur": "ایسی سرگرمیوں سے بچیں جن میں چوٹ کا خطرہ زیادہ ہو۔", "roman": "Injury ka risk barhane wali activities se bachein." },
+    { "en": "Maintain a healthy body weight.", "ur": "جسمانی وزن مناسب رکھیں۔", "roman": "Healthy weight maintain karein." },
+    { "en": "Report joint pain, warmth or swelling immediately.", "ur": "جوڑوں میں درد، سوجن یا گرمی محسوس ہونے پر فوراً ڈاکٹر سے رابطہ کریں۔", "roman": "Joint pain, soojan ya garmi ho to foran doctor ko inform karein." },
+    { "en": "Follow the doctor's bleeding prevention and treatment plan.", "ur": "ڈاکٹر کے خون روکنے اور علاج کے پلان پر عمل کریں۔", "roman": "Doctor ke bleeding prevention aur treatment plan par amal karein." }
+  ],
+  "note": {
+    "en": "Exercise should be adjusted to the patient's condition. Do not exercise an actively bleeding or painful joint without medical guidance.",
+    "ur": "ورزش مریض کی حالت کے مطابق ہونی چاہیے۔ خون بہنے یا درد والے جوڑ کی ورزش طبی رہنمائی کے بغیر نہ کریں۔",
+    "roman": "Exercise patient ki condition ke mutabiq honi chahiye. Bleeding ya dard wale joint ki exercise medical guidance ke baghair na karein."
+  }
+}

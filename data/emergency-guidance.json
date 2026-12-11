@@ -1,0 +1,24 @@
+[
+  {
+    "id": 1,
+    "title": {
+      "en": "Urgent bleeding or serious symptoms",
+      "ur": "شدید خون بہنا یا سنگین علامات",
+      "roman": "Shadeed bleeding ya serious symptoms"
+    },
+    "triggers": [
+      "emergency", "severe bleeding", "uncontrolled bleeding", "bleeding won't stop",
+      "heavy bleeding", "head injury", "hit my head", "unconscious", "can't breathe",
+      "difficulty breathing", "severe pain", "blood in urine", "vomiting blood",
+      "swollen joint", "accident", "ambulance", "urgent", "help now",
+      "ایمرجنسی", "خون", "سر پر چوٹ", "چوٹ", "شدید درد", "بے ہوش",
+      "emergency", "khoon", "sar par chot", "chot", "bleeding", "behosh", "madad"
+    ],
+    "guidance": {
+      "en": "This may be a medical emergency. Seek immediate medical assessment now. Contact your hemophilia doctor/treatment centre and local emergency services right away. Do not delay care. This chatbot cannot diagnose or recommend any medication or dose.",
+      "ur": "یہ طبی ایمرجنسی ہو سکتی ہے۔ فوراً طبی معائنہ کروائیں اور اپنے ہیموفیلیا ڈاکٹر/مرکز اور ایمرجنسی سروسز سے رابطہ کریں۔ تاخیر نہ کریں۔ یہ چیٹ بوٹ تشخیص یا دوا تجویز نہیں کرتا۔",
+      "roman": "Ye medical emergency ho sakti hai. Foran medical assessment karwayein aur apne hemophilia doctor/centre aur emergency services se rabta karein. Takheer na karein. Ye chatbot diagnose ya medicine recommend nahi karta."
+    },
+    "approved": true
+  }
+]

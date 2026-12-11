@@ -1,0 +1,63 @@
+{
+  "intro": {
+    "en": "Our registration process is designed to make hemophilia care easier for patients and their families.",
+    "ur": "ہمارا رجسٹریشن کا عمل مریضوں اور ان کے اہلِ خانہ کے لیے ہیموفیلیا کی دیکھ بھال آسان بنانے کے لیے ترتیب دیا گیا ہے۔",
+    "roman": "Hamara registration ka amal mareezon aur un ke ghar walon ke liye hemophilia ki dekh bhaal asaan banane ke liye hai."
+  },
+  "steps": [
+    {
+      "title": { "en": "Book an Appointment", "ur": "اپائنٹمنٹ حاصل کریں", "roman": "Appointment lein" },
+      "desc": {
+        "en": "Contact our team and select an available appointment date and time.",
+        "ur": "ہماری ٹیم سے رابطہ کریں اور دستیاب تاریخ اور وقت حاصل کریں۔",
+        "roman": "Hamari team se rabta kar ke date aur time lein."
+      }
+    },
+    {
+      "title": { "en": "Initial Doctor Consultation", "ur": "ڈاکٹر سے ابتدائی مشاورت", "roman": "Doctor consultation" },
+      "desc": {
+        "en": "The patient meets the doctor, who reviews the medical history, symptoms and previous diagnosis.",
+        "ur": "مریض ڈاکٹر سے ملاقات کرے گا، جہاں بیماری کی تاریخ، علامات اور پچھلی تشخیص کا جائزہ لیا جائے گا۔",
+        "roman": "Doctor patient ki medical history aur symptoms check karega."
+      }
+    },
+    {
+      "title": { "en": "Medical Assessment & Recommendations", "ur": "طبی معائنہ اور مشورہ", "roman": "Medical tests" },
+      "desc": {
+        "en": "The doctor recommends the required tests, investigations and treatment plan.",
+        "ur": "ڈاکٹر ضروری ٹیسٹ، رپورٹس اور علاج کے بارے میں رہنمائی فراہم کریں گے۔",
+        "roman": "Doctor zaroorat ke mutabiq tests aur reports recommend karega."
+      }
+    },
+    {
+      "title": { "en": "Visit the Treatment Centre", "ur": "مرکز تشریف لائیں", "roman": "Centre visit" },
+      "desc": {
+        "en": "Arrive at the scheduled time with the patient and both parents (especially for children).",
+        "ur": "مقررہ وقت پر مریض کے ساتھ والد اور والدہ بھی آئیں، خصوصاً اگر مریض بچہ ہے۔",
+        "roman": "Appointment ke waqt patient aur dono parents centre aayein, khas taur par bachon ke liye."
+      }
+    },
+    {
+      "title": { "en": "Registration & Counselling", "ur": "رجسٹریشن اور رہنمائی", "roman": "Registration" },
+      "desc": {
+        "en": "Our team reviews the documents, completes registration, and guides the family about treatment, safety, emergencies and follow-up visits.",
+        "ur": "ہماری ٹیم دستاویزات کا جائزہ لے گی، رجسٹریشن مکمل کرے گی اور علاج، احتیاط، ایمرجنسی اور فالو اَپ کے بارے میں رہنمائی فراہم کرے گی۔",
+        "roman": "Hamari team registration complete karegi aur family ko treatment aur safety ke bare mein guide karegi."
+      }
+    }
+  ],
+  "documentsTitle": {
+    "en": "Documents to bring",
+    "ur": "ساتھ لانے والی دستاویزات",
+    "roman": "Sath laane wale documents"
+  },
+  "documents": [
+    { "en": "Patient's previous medical reports", "ur": "مریض کی سابقہ میڈیکل رپورٹس", "roman": "Patient ki purani medical reports" },
+    { "en": "Factor VIII or Factor IX reports, if available", "ur": "فیکٹر 8 یا فیکٹر 9 کی رپورٹس، اگر موجود ہوں", "roman": "Factor 8 ya Factor 9 reports, agar mojood hon" },
+    { "en": "CBC and coagulation profile, if available", "ur": "سی بی سی اور کوایگولیشن پروفائل، اگر موجود ہوں", "roman": "CBC aur coagulation profile, agar mojood hon" },
+    { "en": "Previous treatment and medication records", "ur": "سابقہ علاج اور ادویات کا ریکارڈ", "roman": "Purana treatment aur medication record" },
+    { "en": "Patient's B-Form or CNIC", "ur": "مریض کا ب فارم یا شناختی کارڈ", "roman": "Patient ka B-Form ya CNIC" },
+    { "en": "Both parents' CNICs, where applicable", "ur": "جہاں ضروری ہو، والد اور والدہ کے شناختی کارڈ", "roman": "Dono parents ke CNIC, jahan zaroori ho" },
+    { "en": "Previous prescriptions", "ur": "سابقہ ڈاکٹر کے نسخے", "roman": "Purani prescriptions" }
+  ]
+}

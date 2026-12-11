@@ -1,0 +1,286 @@
+{
+  "intro": {
+    "en": "If a person with Hemophilia experiences an injury or bleeding, follow these steps:",
+    "ur": "اگر ہیموفیلیا کے مریض کو چوٹ لگ جائے یا خون بہنے لگے تو یہ اقدامات کریں:",
+    "roman": "Agar Hemophilia ke mareez ko chot lag jaye ya bleeding ho to ye steps karein:"
+  },
+  "steps": [
+    {
+      "en": "Stay calm and assess the injury.",
+      "ur": "سب سے پہلے مریض کو پرسکون رکھیں اور چوٹ کا جائزہ لیں۔",
+      "roman": "Mareez ko pur-sukoon rakhein aur chot ka jaiza lein."
+    },
+    {
+      "en": "For an external cut, apply firm, continuous pressure using clean gauze or a cloth.",
+      "ur": "اگر جسم پر کٹ لگ جائے تو صاف کپڑے یا گاز سے زخم پر مسلسل مضبوط دباؤ رکھیں۔",
+      "roman": "Agar cut lag jaye to saaf kapray ya gauze se zakhm par musalsal mazboot pressure rakhein."
+    },
+    {
+      "en": "Do not repeatedly remove the cloth to check the wound. Keep pressing for at least 10 minutes, and if blood soaks through, add more cloth on top.",
+      "ur": "زخم کو بار بار کھول کر چیک نہ کریں۔ کم از کم 10 منٹ تک دباؤ رکھیں، اور اگر خون کپڑے سے باہر آ جائے تو پہلے کپڑے کے اوپر مزید کپڑا رکھیں۔",
+      "roman": "Zakhm ko baar baar khol kar check na karein. Kam az kam 10 minute tak pressure rakhein, aur agar khoon kapray se bahar aa jaye to pehle kapray ke oopar mazeed kapra rakh dein."
+    },
+    {
+      "en": "For a suspected bleed into a joint or muscle (pain, warmth, swelling, stiffness), use R.I.C.E.: Rest the area, apply Ice wrapped in a cloth, give gentle Compression with a bandage and Elevate it. Do not massage it or apply heat.",
+      "ur": "اگر جوڑ یا پٹھے میں اندرونی خون بہنے کا شبہ ہو (درد، گرمی، سوجن، اکڑاؤ) تو R.I.C.E. اپنائیں: حصے کو آرام دیں، کپڑے میں لپٹی برف لگائیں، پٹی سے ہلکا دباؤ ڈالیں اور اسے اونچا رکھیں۔ مالش نہ کریں اور گرم سیک نہ دیں۔",
+      "roman": "Agar jorr ya muscle mein andruni bleeding ka shuba ho (dard, garmi, soojan, akrao) to R.I.C.E. apnayein: hissay ko aaram dein, kapray mein lipti barf lagayein, patti se halka pressure dalein aur use ooncha rakhein. Maalish na karein aur garam seak na dein."
+    },
+    {
+      "en": "Contact the patient's Hemophilia doctor or treatment centre immediately and explain the situation clearly: what happened, where on the body, when it happened and how long the bleeding has lasted.",
+      "ur": "فوراً مریض کے ہیموفیلیا ڈاکٹر یا علاج کے مرکز سے رابطہ کریں اور صورتحال واضح طور پر بتائیں: کیا ہوا، جسم کے کس حصے میں، کب ہوا اور خون کتنی دیر سے بہہ رہا ہے۔",
+      "roman": "Foran Hemophilia doctor ya treatment centre se rabta karein aur surat-e-haal wazeh tor par batayein: kya hua, jism ke kis hissay mein, kab hua aur khoon kitni dair se beh raha hai."
+    },
+    {
+      "en": "Use the prescribed clotting factor treatment according to the patient's individual emergency plan. Early treatment limits the bleeding and protects the joints.",
+      "ur": "ڈاکٹر کے تجویز کردہ فیکٹر ٹریٹمنٹ اور ایمرجنسی پلان پر عمل کریں۔ جلد علاج سے خون کم بہتا ہے اور جوڑ محفوظ رہتے ہیں۔",
+      "roman": "Doctor ke prescribed factor treatment aur emergency plan par amal karein. Jald treatment se khoon kam behta hai aur joints mehfooz rehte hain."
+    },
+    {
+      "en": "If the doctor advises it, or the injury is serious, go to the hospital. On arrival, tell the staff first that the patient has Hemophilia so that treatment is given accordingly.",
+      "ur": "اگر ڈاکٹر مشورہ دے یا چوٹ شدید ہو تو ہسپتال جائیں۔ وہاں پہنچتے ہی سب سے پہلے عملے کو بتائیں کہ مریض کو ہیموفیلیا ہے تاکہ اسی کے مطابق علاج کیا جائے۔",
+      "roman": "Agar doctor mashwara de ya chot shadeed ho to hospital jayein. Wahan pohanchte hi sab se pehle amle ko batayein ke mareez ko Hemophilia hai taake usi ke mutabiq treatment kiya jaye."
+    },
+    {
+      "en": "Seek emergency medical care for serious injuries or uncontrolled bleeding.",
+      "ur": "شدید چوٹ یا خون نہ رکنے کی صورت میں فوراً ایمرجنسی طبی امداد حاصل کریں۔",
+      "roman": "Serious injury ya bleeding band na hone par foran emergency medical help lein."
+    },
+    {
+      "en": "Also contact Hemophilia Patients Welfare Society (HPWS) for emergency guidance and help in reaching the right doctor or treatment centre.",
+      "ur": "ہیموفیلیا پیشنٹس ویلفیئر سوسائٹی (HPWS) سے بھی ایمرجنسی رہنمائی اور درست ڈاکٹر یا علاج کے مرکز تک پہنچنے میں مدد کے لیے رابطہ کریں۔",
+      "roman": "Hemophilia Patients Welfare Society (HPWS) se bhi emergency rehnumai aur durust doctor ya treatment centre tak pohanchne mein madad ke liye rabta karein."
+    }
+  ],
+  "callDoctor": {
+    "title": {
+      "en": "What to tell the doctor on the phone",
+      "ur": "فون پر ڈاکٹر کو کیا بتائیں",
+      "roman": "Phone par doctor ko kya batayein"
+    },
+    "intro": {
+      "en": "The doctor decides the treatment based on the situation, so give clear and honest details:",
+      "ur": "ڈاکٹر صورتحال کے مطابق علاج طے کرتا ہے، اس لیے واضح اور درست تفصیل بتائیں:",
+      "roman": "Doctor surat-e-haal ke mutabiq treatment tay karta hai, is liye wazeh aur durust tafseel batayein:"
+    },
+    "items": [
+      {
+        "en": "The patient's name, age and weight, and the type and severity of the bleeding disorder (for example Hemophilia A severe, Hemophilia B or von Willebrand disease).",
+        "ur": "مریض کا نام، عمر اور وزن، اور بیماری کی قسم اور شدت (مثلاً شدید ہیموفیلیا اے، ہیموفیلیا بی یا وان ولیبرانڈ بیماری)۔",
+        "roman": "Mareez ka naam, umar aur wazan, aur bemari ki qisam aur shiddat (masalan severe Hemophilia A, Hemophilia B ya von Willebrand disease)."
+      },
+      {
+        "en": "What happened: the injury or the cause, which part of the body is affected, and when it happened.",
+        "ur": "کیا ہوا: چوٹ یا اس کی وجہ، جسم کا کون سا حصہ متاثر ہے اور کب ہوا۔",
+        "roman": "Kya hua: chot ya us ki wajah, jism ka kaun sa hissa mutasir hai aur kab hua."
+      },
+      {
+        "en": "How the bleeding looks: how heavy it is, how long it has lasted, and whether it is slowing down or continuing.",
+        "ur": "خون کی کیفیت: کتنا زیادہ ہے، کتنی دیر سے بہہ رہا ہے، اور آیا کم ہو رہا ہے یا جاری ہے۔",
+        "roman": "Khoon ki kaifiyat: kitna zyada hai, kitni dair se beh raha hai, aur kya kam ho raha hai ya jari hai."
+      },
+      {
+        "en": "Other symptoms: pain, swelling, difficulty moving, headache, vomiting, drowsiness or blood in urine or stool.",
+        "ur": "دیگر علامات: درد، سوجن، حرکت میں دشواری، سر درد، الٹی، غنودگی یا پیشاب یا پاخانے میں خون۔",
+        "roman": "Doosri alamaat: dard, soojan, harkat mein dushwari, sar dard, ulti, ghunoodgi ya peshab ya pakhane mein khoon."
+      },
+      {
+        "en": "Treatment already given: the name of the factor product, the dose and the time of the last dose, and any other medicine taken.",
+        "ur": "اب تک دیا گیا علاج: فیکٹر کا نام، مقدار اور آخری خوراک کا وقت، اور کوئی اور لی گئی دوا۔",
+        "roman": "Ab tak diya gaya ilaaj: factor ka naam, miqdar aur aakhri dose ka waqt, aur koi aur li gayi dawa."
+      },
+      {
+        "en": "Whether the patient has inhibitors, if known, and your current location so the doctor can guide you to the nearest suitable centre.",
+        "ur": "اگر معلوم ہو تو کیا مریض میں انہیبیٹرز ہیں، اور آپ کی موجودہ جگہ تاکہ ڈاکٹر قریب ترین مناسب مرکز کی طرف رہنمائی کر سکے۔",
+        "roman": "Agar maloom ho to kya mareez mein inhibitors hain, aur aap ki maujooda jagah taake doctor qareeb tareen munasib markaz ki taraf rehnumai kar sake."
+      }
+    ]
+  },
+  "tellStaff": {
+    "title": {
+      "en": "At the hospital or clinic: say it first",
+      "ur": "ہسپتال یا کلینک میں: سب سے پہلے بتائیں",
+      "roman": "Hospital ya clinic mein: sab se pehle batayein"
+    },
+    "intro": {
+      "en": "Doctors and nurses who do not know about the condition may treat the bleeding like an ordinary injury. Make sure they know before anything is done:",
+      "ur": "جو ڈاکٹر یا نرسیں اس بیماری سے واقف نہ ہوں وہ خون بہنے کو عام چوٹ سمجھ سکتے ہیں۔ کوئی بھی کام شروع ہونے سے پہلے انہیں بتا دیں:",
+      "roman": "Jo doctor ya nurses is bemari se waqif na hon woh khoon behne ko aam chot samajh sakte hain. Koi bhi kaam shuru hone se pehle unhein bata dein:"
+    },
+    "items": [
+      {
+        "en": "Say clearly at the reception, triage and to the doctor: \"This patient has Hemophilia (a bleeding disorder).\" Show the medical card or treatment record.",
+        "ur": "استقبالیہ، ٹرائیج اور ڈاکٹر کو واضح طور پر بتائیں: \"اس مریض کو ہیموفیلیا (خون بہنے کی بیماری) ہے۔\" میڈیکل کارڈ یا علاج کا ریکارڈ دکھائیں۔",
+        "roman": "Reception, triage aur doctor ko wazeh tor par batayein: \"Is mareez ko Hemophilia (khoon behne ki bemari) hai.\" Medical card ya ilaaj ka record dikhayein."
+      },
+      {
+        "en": "Ask the staff to contact the patient's hematologist or treatment centre, and to treat the bleeding accordingly. In a serious bleed, ask that treatment is not delayed while waiting for routine tests.",
+        "ur": "عملے سے کہیں کہ وہ مریض کے ہیماٹالوجسٹ یا علاج کے مرکز سے رابطہ کریں اور خون بہنے کا علاج اسی کے مطابق کریں۔ شدید خون بہنے کی صورت میں کہیں کہ معمول کے ٹیسٹوں کے انتظار میں علاج میں تاخیر نہ کی جائے۔",
+        "roman": "Amle se kahein ke woh mareez ke hematologist ya treatment centre se rabta karein aur khoon behne ka ilaaj usi ke mutabiq karein. Shadeed khoon behne ki soorat mein kahein ke mamool ke tests ke intezar mein ilaaj mein takheer na ki jaye."
+      },
+      {
+        "en": "Ask that no injection is given into the muscle, and that stitches, minor procedures, dental work or surgery are not done until the doctors have planned the clotting factor treatment.",
+        "ur": "کہیں کہ پٹھے میں انجکشن نہ لگایا جائے، اور ٹانکے، چھوٹے طریقہ کار، دانت کا علاج یا آپریشن اس وقت تک نہ کیا جائے جب تک ڈاکٹر فیکٹر علاج کا منصوبہ نہ بنا لیں۔",
+        "roman": "Kahein ke muscle mein injection na lagaya jaye, aur tanke, chhote tareeqa-e-kaar, dant ka ilaaj ya operation us waqt tak na kiya jaye jab tak doctor factor ilaaj ka mansooba na bana lein."
+      },
+      {
+        "en": "Do not allow aspirin or anti-inflammatory painkillers such as ibuprofen or diclofenac to be given unless the hematologist approves.",
+        "ur": "جب تک ہیماٹالوجسٹ منظوری نہ دے، اسپرین یا آئبوپروفین اور ڈائیکلوفینک جیسی سوزش کم کرنے والی دردکش ادویات نہ دینے دیں۔",
+        "roman": "Jab tak hematologist manzoori na de, aspirin ya ibuprofen aur diclofenac jaisi sozish kam karne wali dardkush adwiyat na dene dein."
+      },
+      {
+        "en": "Stay with the patient, keep the treatment record with you, and ask the staff to explain every step before it is done.",
+        "ur": "مریض کے ساتھ رہیں، علاج کا ریکارڈ اپنے پاس رکھیں اور عملے سے کہیں کہ ہر قدم اٹھانے سے پہلے اسے سمجھائیں۔",
+        "roman": "Mareez ke sath rahein, ilaaj ka record apne paas rakhein aur amle se kahein ke har qadam uthane se pehle use samjhayein."
+      }
+    ]
+  },
+  "bleedTypes": {
+    "title": {
+      "en": "Common situations and what to do",
+      "ur": "عام صورتیں اور کیا کرنا ہے",
+      "roman": "Aam soortein aur kya karna hai"
+    },
+    "items": [
+      {
+        "name": { "en": "Nosebleed", "ur": "نکسیر", "roman": "Nakseer" },
+        "desc": {
+          "en": "Sit upright and lean slightly forward. Pinch the soft part of the nose firmly for 10 to 15 minutes without releasing. Do not tilt the head back or lie down. If bleeding continues after 15 to 20 minutes, call the doctor and seek medical care.",
+          "ur": "سیدھے بیٹھیں اور ذرا آگے جھکیں۔ ناک کے نرم حصے کو 10 سے 15 منٹ تک بغیر چھوڑے مضبوطی سے دبائے رکھیں۔ سر پیچھے نہ کریں اور لیٹیں نہیں۔ اگر 15 سے 20 منٹ بعد بھی خون جاری رہے تو ڈاکٹر کو فون کریں اور طبی امداد حاصل کریں۔",
+          "roman": "Seedhay baithein aur zara aage jhukein. Naak ke naram hissay ko 10 se 15 minute tak baghair chhorre mazbooti se dabaye rakhein. Sar peeche na karein aur letein nahi. Agar 15 se 20 minute baad bhi khoon jari rahe to doctor ko phone karein aur tibbi imdad hasil karein."
+        }
+      },
+      {
+        "name": { "en": "Bleeding from the mouth, lip or tongue", "ur": "منہ، ہونٹ یا زبان سے خون", "roman": "Munh, honth ya zaban se khoon" },
+        "desc": {
+          "en": "Press firmly with clean gauze or a cloth, and hold a piece of ice on the area. Avoid hot food and drinks. Contact the doctor early, because bleeding in the mouth is hard to control. Go to the hospital at once if the tongue, mouth or throat swells or breathing becomes difficult.",
+          "ur": "صاف گاز یا کپڑے سے مضبوطی سے دبائیں اور اس جگہ برف کا ٹکڑا رکھیں۔ گرم کھانے پینے سے پرہیز کریں۔ ڈاکٹر سے جلد رابطہ کریں کیونکہ منہ کے اندر خون قابو کرنا مشکل ہوتا ہے۔ اگر زبان، منہ یا گلے میں سوجن ہو یا سانس لینا مشکل ہو جائے تو فوراً ہسپتال جائیں۔",
+          "roman": "Saaf gauze ya kapray se mazbooti se dabayein aur us jagah barf ka tukra rakhein. Garam khane peene se parhez karein. Doctor se jald rabta karein kyunke munh ke andar khoon qaboo karna mushkil hota hai. Agar zaban, munh ya galay mein soojan ho ya saans lena mushkil ho jaye to fauran hospital jayein."
+        }
+      },
+      {
+        "name": { "en": "Joint or muscle bleed", "ur": "جوڑ یا پٹھے میں خون", "roman": "Jorr ya muscle mein khoon" },
+        "desc": {
+          "en": "Stop activity, rest the limb and use R.I.C.E. Start the prescribed treatment as early as possible, even before the swelling appears, if the doctor has advised it. Do not massage, force the joint to move or apply heat.",
+          "ur": "حرکت بند کریں، عضو کو آرام دیں اور R.I.C.E. اپنائیں۔ اگر ڈاکٹر نے ہدایت دی ہو تو سوجن ظاہر ہونے سے پہلے ہی تجویز کردہ علاج جلد از جلد شروع کریں۔ مالش نہ کریں، جوڑ کو زبردستی نہ ہلائیں اور گرم سیک نہ دیں۔",
+          "roman": "Harkat band karein, uzv ko aaram dein aur R.I.C.E. apnayein. Agar doctor ne hidayat di ho to soojan zahir hone se pehle hi tajweez kardah ilaaj jald az jald shuru karein. Maalish na karein, jorr ko zabardasti na hilayein aur garam seak na dein."
+        }
+      },
+      {
+        "name": { "en": "Head injury", "ur": "سر کی چوٹ", "roman": "Sar ki chot" },
+        "desc": {
+          "en": "Treat every head injury as serious, even if the patient looks well. Contact the doctor and go to the hospital immediately, because bleeding inside the head can appear hours later. Do not wait for symptoms to start.",
+          "ur": "سر کی ہر چوٹ کو سنگین سمجھیں، چاہے مریض ٹھیک لگے۔ فوراً ڈاکٹر سے رابطہ کریں اور ہسپتال جائیں، کیونکہ سر کے اندر خون کئی گھنٹوں بعد ظاہر ہو سکتا ہے۔ علامات شروع ہونے کا انتظار نہ کریں۔",
+          "roman": "Sar ki har chot ko sangeen samjhein, chahe mareez theek lage. Fauran doctor se rabta karein aur hospital jayein, kyunke sar ke andar khoon kai ghanton baad zahir ho sakta hai. Alamaat shuru hone ka intezar na karein."
+        }
+      },
+      {
+        "name": { "en": "Tooth loss or dental bleeding", "ur": "دانت ٹوٹنا یا دانتوں سے خون", "roman": "Dant tootna ya danton se khoon" },
+        "desc": {
+          "en": "Bite on clean gauze for 10 to 15 minutes. Do not rinse the mouth strongly or spit repeatedly. Call the doctor, because a dental bleed may need clotting factor and a dentist who knows about the condition.",
+          "ur": "صاف گاز کو 10 سے 15 منٹ تک دانتوں میں دبائے رکھیں۔ منہ کو زور سے نہ کھنگالیں اور بار بار نہ تھوکیں۔ ڈاکٹر کو فون کریں، کیونکہ دانت کے خون کے لیے فیکٹر اور ایسے دانتوں کے ڈاکٹر کی ضرورت پڑ سکتی ہے جو اس بیماری سے واقف ہو۔",
+          "roman": "Saaf gauze ko 10 se 15 minute tak danton mein dabaye rakhein. Munh ko zor se na khangalein aur baar baar na thookein. Doctor ko phone karein, kyunke dant ke khoon ke liye factor aur aise dant ke doctor ki zaroorat par sakti hai jo is bemari se waqif ho."
+        }
+      }
+    ]
+  },
+  "donts": {
+    "title": {
+      "en": "What not to do",
+      "ur": "کیا نہیں کرنا چاہیے",
+      "roman": "Kya nahi karna chahiye"
+    },
+    "items": [
+      {
+        "en": "Do not wait to see if it gets better. Early treatment is the most important step.",
+        "ur": "یہ دیکھنے کا انتظار نہ کریں کہ شاید خود ٹھیک ہو جائے۔ جلد علاج سب سے اہم قدم ہے۔",
+        "roman": "Yeh dekhne ka intezar na karein ke shayad khud theek ho jaye. Jald ilaaj sab se ahem qadam hai."
+      },
+      {
+        "en": "Do not give aspirin, ibuprofen or diclofenac for pain.",
+        "ur": "درد کے لیے اسپرین، آئبوپروفین یا ڈائیکلوفینک نہ دیں۔",
+        "roman": "Dard ke liye aspirin, ibuprofen ya diclofenac na dein."
+      },
+      {
+        "en": "Do not allow injections into the muscle.",
+        "ur": "پٹھے میں انجکشن نہ لگنے دیں۔",
+        "roman": "Muscle mein injection na lagne dein."
+      },
+      {
+        "en": "Do not use home remedies such as turmeric, tobacco, ash or ghee on a bleeding wound.",
+        "ur": "خون بہتے زخم پر ہلدی، تمباکو، راکھ یا گھی جیسے گھریلو ٹوٹکے نہ لگائیں۔",
+        "roman": "Khoon behte zakhm par haldi, tambaku, raakh ya ghee jaise gharelu totkay na lagayein."
+      },
+      {
+        "en": "Do not massage a swollen joint or muscle, and do not apply heat to it.",
+        "ur": "سوجے ہوئے جوڑ یا پٹھے کی مالش نہ کریں اور اس پر گرم سیک نہ دیں۔",
+        "roman": "Soojay huay jorr ya muscle ki maalish na karein aur us par garam seak na dein."
+      }
+    ]
+  },
+  "warningTitle": {
+    "en": "Important emergency signs — seek urgent medical assessment",
+    "ur": "خطرے کی علامات — فوری طبی معائنہ ضروری ہے",
+    "roman": "Khatre ki alamaat — foran medical assessment zaroori hai"
+  },
+  "warningSigns": [
+    { "en": "Head injury, even if it initially looks minor.", "ur": "سر پر چوٹ لگنا، چاہے معمولی لگے۔", "roman": "Sar par chot, chahe maamoli lage." },
+    { "en": "Severe headache, vomiting or unusual sleepiness.", "ur": "شدید سر درد، الٹی یا غیر معمولی غنودگی۔", "roman": "Shadeed sar dard, ulti ya ghair maamoli ghunoodgi." },
+    { "en": "Neck pain or stiffness, confusion or blurred vision.", "ur": "گردن میں درد یا اکڑاؤ، الجھن یا دھندلا نظر آنا۔", "roman": "Gardan mein dard ya akrao, uljhan ya dhundla nazar aana." },
+    { "en": "Swelling or bleeding in the mouth, tongue or throat, or difficulty breathing or swallowing.", "ur": "منہ، زبان یا گلے میں سوجن یا خون، یا سانس لینے یا نگلنے میں دشواری۔", "roman": "Munh, zaban ya galay mein soojan ya khoon, ya saans lene ya nigalne mein dushwari." },
+    { "en": "Severe abdominal pain.", "ur": "پیٹ میں شدید درد۔", "roman": "Pet mein shadeed dard." },
+    { "en": "Significant muscle or joint swelling.", "ur": "پٹھوں یا جوڑوں میں شدید سوجن۔", "roman": "Muscles ya joints mein shadeed soojan." },
+    { "en": "Blood in urine or stool, or vomiting blood.", "ur": "پیشاب یا پاخانے میں خون، یا خون کی الٹی۔", "roman": "Peshab ya pakhane mein khoon, ya khoon ki ulti." },
+    { "en": "Bleeding that does not stop.", "ur": "خون کا مسلسل بہنا۔", "roman": "Khoon ka musalsal behna." }
+  ],
+  "ambulance": {
+    "en": "If the patient is in serious danger, call an ambulance (Rescue 1122 in Punjab) and tell the operator that the patient has Hemophilia.",
+    "ur": "اگر مریض شدید خطرے میں ہو تو ایمبولینس بلائیں (پنجاب میں ریسکیو 1122) اور آپریٹر کو بتائیں کہ مریض کو ہیموفیلیا ہے۔",
+    "roman": "Agar mareez shadeed khatre mein ho to ambulance bulayein (Punjab mein Rescue 1122) aur operator ko batayein ke mareez ko Hemophilia hai."
+  },
+  "contactHpws": {
+    "title": {
+      "en": "Contact Hemophilia Patients Welfare Society (HPWS)",
+      "ur": "ہیموفیلیا پیشنٹس ویلفیئر سوسائٹی (HPWS) سے رابطہ کریں",
+      "roman": "Hemophilia Patients Welfare Society (HPWS) se rabta karein"
+    },
+    "body": {
+      "en": "HPWS can give emergency guidance and help patients and families in Lahore reach the right doctor or treatment centre, based on available resources. Use the helpline on this page. HPWS guidance does not replace emergency care at a hospital, so never delay going to the hospital when the situation is serious.",
+      "ur": "HPWS لاہور میں مریضوں اور خاندانوں کو ایمرجنسی رہنمائی دے سکتی ہے اور دستیاب وسائل کے مطابق درست ڈاکٹر یا علاج کے مرکز تک پہنچنے میں مدد کر سکتی ہے۔ اس صفحے پر دی گئی ہیلپ لائن استعمال کریں۔ HPWS کی رہنمائی ہسپتال کی ایمرجنسی کی جگہ نہیں لیتی، اس لیے صورتحال سنگین ہو تو ہسپتال جانے میں ہرگز دیر نہ کریں۔",
+      "roman": "HPWS Lahore mein mareezon aur khandanon ko emergency rehnumai de sakti hai aur dastyaab wasail ke mutabiq durust doctor ya treatment centre tak pohanchne mein madad kar sakti hai. Is page par di gayi helpline istemal karein. HPWS ki rehnumai hospital ki emergency ki jagah nahi leti, is liye surat-e-haal sangeen ho to hospital jane mein hargiz dair na karein."
+    }
+  },
+  "prepare": {
+    "title": {
+      "en": "Be prepared before an emergency happens",
+      "ur": "ایمرجنسی سے پہلے تیاری رکھیں",
+      "roman": "Emergency se pehle tayyari rakhein"
+    },
+    "items": [
+      {
+        "en": "Keep a medical card or note with the diagnosis, type, severity, treatment product, doctor's name and emergency numbers, and carry it at all times.",
+        "ur": "تشخیص، قسم، شدت، علاج کی دوا، ڈاکٹر کا نام اور ہنگامی نمبروں والا میڈیکل کارڈ یا پرچی ہر وقت ساتھ رکھیں۔",
+        "roman": "Tashkhees, qisam, shiddat, ilaaj ki dawa, doctor ka naam aur hangami numbron wala medical card ya parchi har waqt sath rakhein."
+      },
+      {
+        "en": "Ask your hematologist for a written emergency plan that says what to do, which treatment to use and when to go to the hospital.",
+        "ur": "اپنے ہیماٹالوجسٹ سے تحریری ایمرجنسی پلان لیں جس میں لکھا ہو کیا کرنا ہے، کون سا علاج استعمال کرنا ہے اور ہسپتال کب جانا ہے۔",
+        "roman": "Apne hematologist se tehreeri emergency plan lein jis mein likha ho kya karna hai, kaun sa ilaaj istemal karna hai aur hospital kab jana hai."
+      },
+      {
+        "en": "Save the numbers of the doctor, the treatment centre, an ambulance and HPWS on every family member's phone.",
+        "ur": "ڈاکٹر، علاج کے مرکز، ایمبولینس اور HPWS کے نمبر گھر کے ہر فرد کے فون میں محفوظ کریں۔",
+        "roman": "Doctor, treatment centre, ambulance aur HPWS ke numbers ghar ke har fard ke phone mein mehfooz karein."
+      },
+      {
+        "en": "Teach family members, teachers and caregivers the first steps and tell them clearly that the patient has Hemophilia.",
+        "ur": "گھر والوں، اساتذہ اور نگہداشت کرنے والوں کو ابتدائی اقدامات سکھائیں اور انہیں واضح طور پر بتائیں کہ مریض کو ہیموفیلیا ہے۔",
+        "roman": "Ghar walon, asatza aur nigehdasht karne walon ko ibtidai iqdamaat sikhayein aur unhein wazeh tor par batayein ke mareez ko Hemophilia hai."
+      }
+    ]
+  },
+  "medicationWarning": {
+    "en": "Do not use any medicine without first consulting a doctor. In case of bleeding or any doubt, call our helpline immediately. Treatment is decided by a doctor according to the patient's condition.",
+    "ur": "ڈاکٹر سے مشورہ کیے بغیر کوئی بھی دوا استعمال نہ کریں۔ بلیڈنگ یا کسی بھی شک کی صورت میں فوراً ہماری ہیلپ لائن پر کال کریں۔ علاج ڈاکٹر مریض کی حالت کے مطابق طے کرے گا۔",
+    "roman": "Doctor se mashwara kiye baghair koi bhi dawa istemal na karein. Bleeding ya kisi bhi shak ki surat mein foran hamari helpline par call karein. Treatment doctor patient ki condition ke mutabiq decide karega."
+  }
+}

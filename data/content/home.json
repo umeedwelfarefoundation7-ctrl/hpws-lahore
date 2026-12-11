@@ -1,0 +1,43 @@
+{
+  "slides": [
+    {
+      "image": "/main.jpg",
+      "headline": {
+        "en": "Living with hemophilia, supported every step of the way",
+        "ur": "ہیموفیلیا کے ساتھ زندگی — ہر قدم پر آپ کے ساتھ",
+        "roman": "Hemophilia ke sath zindagi — har qadam par aap ke sath"
+      },
+      "sub": {
+        "en": "Awareness, patient registration, emergency guidance, consultation and physiotherapy.",
+        "ur": "آگاہی، رجسٹریشن، ایمرجنسی رہنمائی، مشاورت اور فزیوتھراپی۔",
+        "roman": "Awareness, registration, emergency rehnumai, consultation aur physiotherapy."
+      }
+    },
+    {
+         "image": "/main1.jpg",
+      "headline": {
+        "en": "Care and guidance for patients and families",
+        "ur": "مریضوں اور خاندانوں کے لیے دیکھ بھال اور رہنمائی",
+        "roman": "Mareezon aur khandanon ke liye care aur rehnumai"
+      },
+      "sub": {
+        "en": "Information in English, Urdu and Roman Urdu so everyone can understand.",
+        "ur": "معلومات انگریزی، اردو اور رومن اردو میں تاکہ سب سمجھ سکیں۔",
+        "roman": "Maloomat English, Urdu aur Roman Urdu mein taake sab samajh saken."
+      }
+    },
+    {
+         "image": "/main2.jpg",
+      "headline": {
+        "en": "Protecting joints, improving lives",
+        "ur": "جوڑوں کی حفاظت، زندگی میں بہتری",
+        "roman": "Joints ki hifazat, zindagi mein behtari"
+      },
+      "sub": {
+        "en": "Physiotherapy and rehabilitation support for better mobility.",
+        "ur": "بہتر حرکت کے لیے فزیوتھراپی اور بحالی کی معاونت۔",
+        "roman": "Behtar movement ke liye physiotherapy aur rehabilitation support."
+      }
+    }
+  ]
+}

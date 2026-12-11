@@ -1,0 +1,272 @@
+[
+  {
+    "id": 1,
+    "category": "general",
+    "keywords": [
+      "hemophilia", "haemophilia", "bleeding disorder", "clotting", "factor", "inherited", "genetic",
+      "ہیموفیلیا", "موروثی", "خون جمنے", "بیماری", "warasati", "khandani"
+    ],
+    "question": {
+      "en": "What is hemophilia?",
+      "ur": "ہیموفیلیا کیا ہے؟",
+      "roman": "Hemophilia kya hai?"
+    },
+    "answer": {
+      "en": "Hemophilia is an inherited bleeding disorder where the blood does not clot properly due to a deficiency of clotting factors. This is general information only — please consult your hematology team.",
+      "ur": "ہیموفیلیا خون جمنے کی ایک موروثی بیماری ہے جس میں کلاٹنگ فیکٹرز کی کمی ہوتی ہے۔ یہ عمومی معلومات ہیں، براہ کرم اپنے ڈاکٹر سے رجوع کریں۔",
+      "roman": "Hemophilia aik warasati bleeding disorder hai jis mein clotting factors ki kami ki wajah se khoon theek se nahi jamta. Ye aam maloomat hain, apne doctor se rujoo karein."
+    }
+  },
+  {
+    "id": 2,
+    "category": "general",
+    "keywords": [
+      "symptoms", "signs", "bruise", "bruising", "swelling", "joint pain", "muscle pain", "prolonged bleeding",
+      "علامات", "نیل", "سوجن", "درد", "alamaat", "neel", "soojan", "dard"
+    ],
+    "question": {
+      "en": "What are the symptoms of hemophilia?",
+      "ur": "ہیموفیلیا کی علامات کیا ہیں؟",
+      "roman": "Hemophilia ki alamaat kya hain?"
+    },
+    "answer": {
+      "en": "Common symptoms include frequent bruising, prolonged bleeding, joint swelling, muscle pain and bleeding after injuries.",
+      "ur": "عام علامات میں نیل پڑنا، زیادہ دیر خون بہنا، جوڑوں میں سوجن، پٹھوں میں درد اور چوٹ کے بعد خون بہنا شامل ہیں۔",
+      "roman": "Aam alamaat mein neel parna, dair tak khoon behna, joints mein soojan, muscles mein dard aur chot ke baad bleeding shamil hain."
+    }
+  },
+  {
+    "id": 3,
+    "category": "general",
+    "keywords": [
+      "cure", "curable", "permanent", "treatment", "treatable", "lifelong", "manage",
+      "علاج", "مستقل", "ممکن", "ilaaj", "ilaj", "mumkin", "mustaqil"
+    ],
+    "question": {
+      "en": "Is hemophilia curable?",
+      "ur": "کیا ہیموفیلیا کا علاج ممکن ہے؟",
+      "roman": "Kya hemophilia ka ilaaj mumkin hai?"
+    },
+    "answer": {
+      "en": "There is currently no widely available permanent cure, but with proper treatment patients can live healthy, active lives.",
+      "ur": "فی الحال عام دستیاب مستقل علاج موجود نہیں، لیکن مناسب علاج سے مریض صحت مند زندگی گزار سکتے ہیں۔",
+      "roman": "Filhal mustaqil ilaaj aam dastyaab nahi, lekin sahi treatment se mareez sehatmand active zindagi guzar sakte hain."
+    }
+  },
+  {
+    "id": 4,
+    "category": "general",
+    "keywords": [
+      "school", "children", "kids", "child", "play", "sports", "activities", "study",
+      "بچے", "اسکول", "کھیل", "bachay", "bachon", "school", "khel"
+    ],
+    "question": {
+      "en": "Can children with hemophilia go to school and play?",
+      "ur": "کیا ہیموفیلیا کے بچے اسکول اور کھیل سکتے ہیں؟",
+      "roman": "Kya hemophilia ke bachay school ja aur khel sakte hain?"
+    },
+    "answer": {
+      "en": "Yes. With proper treatment, precautions and suitable activities, children can attend school and enjoy an active life.",
+      "ur": "جی ہاں، مناسب علاج، احتیاط اور موزوں سرگرمیوں سے بچے اسکول جا سکتے اور فعال زندگی گزار سکتے ہیں۔",
+      "roman": "Ji haan, sahi treatment, ehtiyaat aur suitable activities ke sath bachay school ja sakte hain."
+    }
+  },
+  {
+    "id": 5,
+    "category": "registration",
+    "keywords": [
+      "register", "registration", "enroll", "appointment", "book", "visit", "new patient", "admission", "consultation",
+      "رجسٹریشن", "اپائنٹمنٹ", "مریض", "داخلہ", "appointment", "dakhla", "mareez"
+    ],
+    "question": {
+      "en": "How do I register as a patient or book an appointment?",
+      "ur": "مریض کے طور پر رجسٹریشن یا اپائنٹمنٹ کیسے کریں؟",
+      "roman": "Patient registration ya appointment kaise karein?"
+    },
+    "answer": {
+      "en": "Contact our team on the helpline (0311 1333031) to book an appointment, then visit with the patient's medical reports, CNIC/B-Form and previous prescriptions. See the Registration page for full steps.",
+      "ur": "اپائنٹمنٹ کے لیے ہیلپ لائن (03111333031) پر رابطہ کریں، پھر مریض کی رپورٹس، شناختی کارڈ/ب فارم اور نسخوں کے ساتھ تشریف لائیں۔ تفصیل رجسٹریشن صفحے پر ہے۔",
+      "roman": "Appointment ke liye helpline (0311 1333031) par rabta karein, phir patient ki reports, CNIC/B-Form aur prescriptions ke sath aayein. Tafseel Registration page par hai."
+    }
+  },
+  {
+    "id": 6,
+    "category": "registration",
+    "keywords": [
+      "documents", "papers", "reports", "cnic", "b-form", "bform", "cbc", "factor report", "prescriptions", "bring", "required",
+      "دستاویزات", "رپورٹس", "شناختی کارڈ", "ب فارم", "نسخے", "kaghazat", "dastawaizat"
+    ],
+    "question": {
+      "en": "What documents do I need to bring for registration?",
+      "ur": "رجسٹریشن کے لیے کون سی دستاویزات درکار ہیں؟",
+      "roman": "Registration ke liye kaun se documents chahiye?"
+    },
+    "answer": {
+      "en": "Bring previous medical reports, Factor VIII/IX reports if available, CBC/coagulation profile, previous treatment records, the patient's B-Form/CNIC, both parents' CNICs where applicable, and previous prescriptions.",
+      "ur": "سابقہ رپورٹس، فیکٹر 8/9 رپورٹس (اگر ہوں)، سی بی سی، علاج کا ریکارڈ، مریض کا ب فارم/شناختی کارڈ، والدین کے شناختی کارڈ اور پرانے نسخے لائیں۔",
+      "roman": "Purani reports, Factor 8/9 reports (agar hon), CBC, treatment record, patient ka B-Form/CNIC, parents ke CNIC aur purani prescriptions layein."
+    }
+  },
+  {
+    "id": 7,
+    "category": "physiotherapy",
+    "keywords": [
+      "physiotherapy", "physio", "exercise", "rehab", "rehabilitation", "joints", "mobility", "stiffness", "muscle", "recovery",
+      "فزیوتھراپی", "ورزش", "جوڑ", "پٹھے", "exercise", "warjish", "joints"
+    ],
+    "question": {
+      "en": "Is physiotherapy important for hemophilia?",
+      "ur": "کیا ہیموفیلیا میں فزیوتھراپی ضروری ہے؟",
+      "roman": "Kya hemophilia mein physiotherapy zaroori hai?"
+    },
+    "answer": {
+      "en": "Yes. Physiotherapy protects joints, improves muscle strength and mobility, and supports recovery after bleeds. Do not exercise an actively bleeding or painful joint without medical guidance.",
+      "ur": "جی ہاں، فزیوتھراپی جوڑوں کی حفاظت، پٹھوں کی طاقت اور حرکت بہتر بناتی ہے۔ خون بہنے یا درد والے جوڑ کی ورزش طبی رہنمائی کے بغیر نہ کریں۔",
+      "roman": "Ji haan, physiotherapy joints ki hifazat, muscle strength aur movement behtar banati hai. Bleeding ya dard wale joint ki exercise medical guidance ke baghair na karein."
+    }
+  },
+  {
+    "id": 8,
+    "category": "donations",
+    "keywords": [
+      "donate", "donation", "donations", "zakat", "zakaat", "sadqa", "charity", "bank", "bankislami", "account", "iban", "fund", "contribute",
+      "عطیہ", "عطیات", "زکوٰۃ", "زکوۃ", "صدقہ", "بینک", "اکاؤنٹ", "atiya", "atiyaat", "zakat"
+    ],
+    "question": {
+      "en": "How can I donate or give Zakat?",
+      "ur": "میں عطیہ یا زکوٰۃ کیسے دے سکتا ہوں؟",
+      "roman": "Main donation ya zakat kaise de sakta hoon?"
+    },
+    "answer": {
+      "en": "You can donate via BankIslami — Account Title: Hemophilia Patients Welfare Society, Account #: 205300005150201, IBAN: PK39BKIP0205300005150201 (details on the Donations page). Zakat is kept separate from general donations.",
+      "ur": "آپ بینک اسلامی (Hemophilia Patients Welfare Society، اکاؤنٹ نمبر 205300005150201، IBAN: PK39BKIP0205300005150201) کے ذریعے عطیہ دے سکتے ہیں (تفصیل عطیات صفحے پر)۔ زکوٰۃ کو عام عطیات سے الگ رکھا جاتا ہے۔",
+      "roman": "Aap BankIslami (Account Title: Hemophilia Patients Welfare Society, Account: 205300005150201, IBAN: PK39BKIP0205300005150201) ke zariye donation de sakte hain. Zakat ko aam donations se alag rakha jata hai."
+    }
+  },
+  {
+    "id": 9,
+    "category": "partners",
+    "keywords": [
+      "financial", "support", "help", "money", "business", "save one life", "partners", "aid", "assistance", "free", "cost",
+      "مالی", "معاونت", "مدد", "کاروبار", "شراکت دار", "maali", "madad", "business", "paisa"
+    ],
+    "question": {
+      "en": "Is financial support available for patients?",
+      "ur": "کیا مریضوں کے لیے مالی معاونت دستیاب ہے؟",
+      "roman": "Kya patients ke liye financial support available hai?"
+    },
+    "answer": {
+      "en": "Through partners such as Save One Life, registered patients may receive financial support for their betterment, including help to start a small business. See the Partners page.",
+      "ur": "سیو ون لائف جیسے شراکت داروں کے ذریعے رجسٹرڈ مریضوں کو مالی معاونت مل سکتی ہے، بشمول کاروبار شروع کرنے میں مدد۔ شراکت دار صفحہ دیکھیں۔",
+      "roman": "Save One Life jaise partners ke zariye registered patients ko financial support mil sakti hai, including business shuru karne mein madad. Partners page dekhein."
+    }
+  },
+  {
+    "id": 10,
+    "category": "contact",
+    "keywords": [
+      "contact", "helpline", "phone", "number", "call", "address", "location", "where", "lahore", "chughtai", "jail road", "gulberg", "hours", "timing", "timings", "open", "office",
+      "رابطہ", "ہیلپ لائن", "فون", "نمبر", "پتہ", "اوقات", "لاہور", "rabta", "pata", "waqt", "auqaat"
+    ],
+    "question": {
+      "en": "How can I contact HPWS? What is the helpline, address, and hours?",
+      "ur": "میں ایچ پی ڈبلیو ایس سے کیسے رابطہ کروں؟ ہیلپ لائن، پتہ اور اوقات کیا ہیں؟",
+      "roman": "Main HPWS se kaise rabta karoon? Helpline, address aur timings kya hain?"
+    },
+    "answer": {
+      "en": "Call our helpline 0311 1333031 (Monday–Saturday, 9:00 AM – 5:00 PM). Our address is Inside Chughtai Lab, Old Building, 10 Jail Rd, Gulberg V, Lahore.",
+      "ur": "ہیلپ لائن 03111333031 پر کال کریں (پیر تا ہفتہ، صبح 9 تا شام 5)۔ پتہ: چغتائی لیب، اولڈ بلڈنگ، 10 جیل روڈ، گلبرگ پنجم، لاہور۔",
+      "roman": "Helpline 03111333031 par call karein (Monday–Saturday, 9 AM – 5 PM). Address: Inside Chughtai Lab, Old Building, 10 Jail Rd, Gulberg V, Lahore."
+    }
+  },
+  {
+    "id": 11,
+    "category": "emergency",
+    "keywords": [
+      "emergency", "bleeding", "severe", "uncontrolled", "pressure", "gauze", "first aid", "urgent",
+      "ایمرجنسی", "خون", "شدید", "دباؤ", "khoon", "behna", "madad"
+    ],
+    "question": {
+      "en": "What should I do in a bleeding emergency?",
+      "ur": "خون بہنے کی ایمرجنسی میں کیا کروں؟",
+      "roman": "Bleeding emergency mein kya karoon?"
+    },
+    "answer": {
+      "en": "For severe or uncontrolled bleeding, apply firm pressure with clean gauze, do not repeatedly check the wound, contact your hemophilia doctor/treatment centre immediately, and seek emergency medical care. Do not self-administer any factor or injection.",
+      "ur": "شدید خون بہنے پر صاف گاز سے مضبوط دباؤ دیں، زخم بار بار نہ کھولیں، فوراً اپنے ڈاکٹر/مرکز سے رابطہ کریں اور ایمرجنسی طبی امداد لیں۔ کوئی فیکٹر یا انجیکشن خود نہ لگائیں۔",
+      "roman": "Shadeed bleeding par saaf gauze se mazboot pressure dein, zakhm baar baar na kholein, foran doctor/centre se rabta karein aur emergency medical care lein. Koi factor ya injection khud na lagayein."
+    }
+  },
+  {
+    "id": 12,
+    "category": "emergency",
+    "keywords": [
+      "head injury", "hit head", "head", "bump", "concussion", "brain",
+      "سر", "چوٹ", "sar", "chot"
+    ],
+    "question": {
+      "en": "I hit my head and I have hemophilia — what now?",
+      "ur": "میرے سر پر چوٹ لگی ہے اور مجھے ہیموفیلیا ہے، اب کیا کروں؟",
+      "roman": "Mere sar par chot lagi hai aur mujhe hemophilia hai, ab kya karoon?"
+    },
+    "answer": {
+      "en": "A head injury can be serious with hemophilia. Seek urgent medical assessment immediately and contact your hematology team and emergency services. Do not wait. This chatbot cannot diagnose or advise on medication.",
+      "ur": "ہیموفیلیا میں سر کی چوٹ سنگین ہو سکتی ہے۔ فوراً طبی معائنہ کروائیں اور اپنے ڈاکٹر و ایمرجنسی سروسز سے رابطہ کریں۔ انتظار نہ کریں۔",
+      "roman": "Hemophilia mein sar ki chot serious ho sakti hai. Foran medical assessment karwayein aur apne doctor aur emergency services se rabta karein. Intezar na karein."
+    }
+  },
+  {
+    "id": 13,
+    "category": "general",
+    "keywords": [
+      "types", "type", "hemophilia a", "hemophilia b", "factor 8", "factor viii", "factor 9", "factor ix", "difference", "kinds",
+      "اقسام", "قسم", "فیکٹر 8", "فیکٹر 9", "ہیموفیلیا اے", "ہیموفیلیا بی", "aqsam", "qism"
+    ],
+    "question": {
+      "en": "Which types of hemophilia exist?",
+      "ur": "ہیموفیلیا کی کون سی اقسام ہیں؟",
+      "roman": "Hemophilia ki kaun si types hain?"
+    },
+    "answer": {
+      "en": "The two most common types are Hemophilia A (deficiency of clotting Factor VIII / Factor 8) and Hemophilia B (deficiency of clotting Factor IX / Factor 9).",
+      "ur": "ہیموفیلیا کی دو عام اقسام ہیں: ہیموفیلیا اے (فیکٹر 8 کی کمی) اور ہیموفیلیا بی (فیکٹر 9 کی کمی)۔",
+      "roman": "Is ki do aam types hain: Hemophilia A (Factor 8 ki kami) aur Hemophilia B (Factor 9 ki kami)."
+    }
+  },
+  {
+    "id": 14,
+    "category": "safety",
+    "keywords": [
+      "safety", "precautions", "medicine", "medicines", "aspirin", "ibuprofen", "painkiller", "injection", "dentist", "dental", "medical id", "avoid",
+      "احتیاط", "دوا", "ادویات", "اسپرین", "آئبوپروفین", "انجیکشن", "دانت", "ehtiyaat", "dawa", "dawai", "parhez"
+    ],
+    "question": {
+      "en": "What safety precautions and medicines should hemophilia patients avoid?",
+      "ur": "ہیموفیلیا کے مریضوں کو کن احتیاطی تدابیر اور ادویات سے پرہیز کرنا چاہیے؟",
+      "roman": "Hemophilia ke mareezon ko kin ehtiyaati tadabeer aur dawaiyon se parhez karna chahiye?"
+    },
+    "answer": {
+      "en": "Always carry a hemophilia medical ID card, inform doctors and dentists before any procedure, and never take injections or medicines without medical advice. Avoid aspirin and ibuprofen unless specifically approved by your treating doctor.",
+      "ur": "ہمیشہ ہیموفیلیا کا شناختی کارڈ ساتھ رکھیں، کسی بھی علاج سے پہلے ڈاکٹر اور دانتوں کے ڈاکٹر کو بتائیں، اور طبی مشورے کے بغیر کوئی انجیکشن یا دوا نہ لیں۔ اسپرین اور آئبوپروفین سے پرہیز کریں جب تک ڈاکٹر اجازت نہ دے۔",
+      "roman": "Hamesha hemophilia medical ID card sath rakhein, kisi bhi procedure se pehle doctor aur dentist ko batayein, aur medical advice ke baghair koi injection ya dawa na lein. Aspirin aur ibuprofen se parhez karein jab tak doctor ijazat na de."
+    }
+  },
+  {
+    "id": 15,
+    "category": "about",
+    "keywords": [
+      "director", "doctor", "dr", "shahla", "sohail", "lead", "who", "team", "physiotherapist",
+      "ڈائریکٹر", "ڈاکٹر", "شہلا", "سہیل", "ٹیم", "shahla sohail"
+    ],
+    "question": {
+      "en": "Who leads HPWS and physiotherapy care?",
+      "ur": "ایچ پی ڈبلیو ایس کی ڈائریکٹر اور فزیوتھراپی کی سربراہ کون ہیں؟",
+      "roman": "HPWS ki director aur physiotherapy ki sarbarah kaun hain?"
+    },
+    "answer": {
+      "en": "Dr. Shahla Sohail serves as the Director and Physiotherapy lead at Hemophilia Patients Welfare Society (HPWS). You can reach our team via the helpline 0311 1333031.",
+      "ur": "ڈاکٹر شہلا سہیل ہیموفیلیا پیشنٹس ویلفیئر سوسائٹی (HPWS) کی ڈائریکٹر اور فزیوتھراپی کی سربراہ ہیں۔ آپ ہیلپ لائن 03111333031 پر رابطہ کر سکتے ہیں۔",
+      "roman": "Dr. Shahla Sohail Hemophilia Patients Welfare Society (HPWS) ki Director aur Physiotherapy lead hain. Aap helpline 0311 1333031 par rabta kar sakte hain."
+    }
+  }
+]

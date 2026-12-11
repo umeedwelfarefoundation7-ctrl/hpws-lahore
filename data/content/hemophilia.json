@@ -1,0 +1,295 @@
+{
+  "whatIs": {
+    "title": {
+      "en": "What is Hemophilia?",
+      "ur": "ہیموفیلیا کیا ہے؟",
+      "roman": "Hemophilia kya hai?"
+    },
+    "paragraphs": [
+      {
+        "en": "Hemophilia is a rare inherited bleeding disorder in which the blood does not clot properly because the body has low levels or a deficiency of certain clotting factors.",
+        "ur": "ہیموفیلیا خون جمنے کی ایک موروثی بیماری ہے جس میں خون کو جمانے والے مخصوص عوامل (Clotting Factors) کی کمی ہوتی ہے۔",
+        "roman": "Hemophilia aik warasati bemari hai jis mein khoon jamne wale khaas factors ki kami hoti hai."
+      },
+      {
+        "en": "People with hemophilia may experience prolonged bleeding after injuries, surgery, or dental procedures. They may also experience internal bleeding, especially in joints and muscles.",
+        "ur": "اس وجہ سے چوٹ لگنے یا زخم آنے پر خون عام افراد کی نسبت زیادہ دیر تک بہہ سکتا ہے۔ اس بیماری میں جوڑوں اور پٹھوں کے اندر بھی خون جمع ہو سکتا ہے۔",
+        "roman": "Is wajah se chot lagne ya zakhm hone par khoon dair se rukta hai. Is mein joints aur muscles ke andar bhi bleeding ho sakti hai."
+      },
+      {
+        "en": "Hemophilia is one of several inherited bleeding disorders. Others include von Willebrand disease and deficiencies of other clotting factors, described below.",
+        "ur": "ہیموفیلیا خون بہنے کی کئی موروثی بیماریوں میں سے ایک ہے۔ دیگر میں وان ولیبرانڈ بیماری اور خون جمانے والے دوسرے عوامل کی کمی شامل ہیں، جن کی تفصیل نیچے دی گئی ہے۔",
+        "roman": "Hemophilia khoon behne ki kai warasati bemariyon mein se aik hai. Doosri bemariyon mein von Willebrand disease aur khoon jamane wale doosre factors ki kami shamil hain, jin ki tafseel neeche di gayi hai."
+      }
+    ]
+  },
+  "types": {
+    "title": {
+      "en": "Types of Hemophilia and Related Bleeding Disorders",
+      "ur": "ہیموفیلیا اور اس سے متعلقہ بیماریوں کی اقسام",
+      "roman": "Hemophilia aur is se mutaliqa bemariyon ki types"
+    },
+    "items": [
+      {
+        "name": { "en": "Hemophilia A", "ur": "ہیموفیلیا اے", "roman": "Hemophilia A" },
+        "desc": {
+          "en": "Caused by a deficiency of clotting Factor VIII (Factor 8). It is the most common type of hemophilia. It is passed on through the X chromosome, so it mainly affects boys and men.",
+          "ur": "فیکٹر 8 کی کمی کی وجہ سے ہوتی ہے۔ یہ ہیموفیلیا کی سب سے عام قسم ہے۔ یہ ایکس کروموسوم کے ذریعے منتقل ہوتی ہے، اس لیے زیادہ تر لڑکوں اور مردوں کو متاثر کرتی ہے۔",
+          "roman": "Factor 8 (VIII) ki kami ki wajah se hoti hai. Yeh hemophilia ki sab se aam qisam hai. Yeh X chromosome ke zariye muntaqil hoti hai, is liye zyada tar larkon aur mardon ko mutasir karti hai."
+        }
+      },
+      {
+        "name": { "en": "Hemophilia B", "ur": "ہیموفیلیا بی", "roman": "Hemophilia B" },
+        "desc": {
+          "en": "Caused by a deficiency of clotting Factor IX (Factor 9). It is less common than Hemophilia A and is also passed on through the X chromosome.",
+          "ur": "فیکٹر 9 کی کمی کی وجہ سے ہوتی ہے۔ یہ ہیموفیلیا اے سے کم عام ہے اور یہ بھی ایکس کروموسوم کے ذریعے منتقل ہوتی ہے۔",
+          "roman": "Factor 9 (IX) ki kami ki wajah se hoti hai. Yeh Hemophilia A se kam aam hai aur yeh bhi X chromosome ke zariye muntaqil hoti hai."
+        }
+      },
+      {
+        "name": { "en": "Hemophilia C (Factor XI Deficiency)", "ur": "ہیموفیلیا سی (فیکٹر 11 کی کمی)", "roman": "Hemophilia C (Factor 11 ki kami)" },
+        "desc": {
+          "en": "Caused by a deficiency of Factor XI (Factor 11). It is not linked to the X chromosome, so it can affect both males and females. Bleeding is usually milder and often occurs after surgery, dental work or injury, and it does not always match the factor level.",
+          "ur": "فیکٹر 11 کی کمی کی وجہ سے ہوتی ہے۔ یہ ایکس کروموسوم سے منسلک نہیں، اس لیے مردوں اور خواتین دونوں کو ہو سکتی ہے۔ خون بہنا عموماً ہلکا ہوتا ہے اور اکثر آپریشن، دانت کے علاج یا چوٹ کے بعد ہوتا ہے، اور یہ ہمیشہ فیکٹر کی سطح کے مطابق نہیں ہوتا۔",
+          "roman": "Factor 11 (XI) ki kami ki wajah se hoti hai. Yeh X chromosome se munsalik nahi, is liye mardon aur khawateen dono ko ho sakti hai. Khoon behna aam tor par halka hota hai aur aksar operation, dant ke ilaj ya chot ke baad hota hai, aur yeh hamesha factor ki satah ke mutabiq nahi hota."
+        }
+      },
+      {
+        "name": { "en": "Von Willebrand Disease (VWD)", "ur": "وان ولیبرانڈ بیماری (VWD)", "roman": "Von Willebrand Disease (VWD)" },
+        "desc": {
+          "en": "The most common inherited bleeding disorder. It is caused by a low level or faulty working of von Willebrand factor, a protein that helps platelets stick together and carries Factor VIII in the blood. It affects males and females equally. Common signs are frequent nosebleeds, easy bruising, gum bleeding and heavy periods. Type 1 is the mildest and most common, Type 2 has several sub-types, and Type 3 is rare but severe.",
+          "ur": "خون بہنے کی سب سے عام موروثی بیماری۔ یہ وان ولیبرانڈ فیکٹر کی کمی یا خرابی کی وجہ سے ہوتی ہے، جو ایک پروٹین ہے اور پلیٹلیٹس کو آپس میں جوڑنے اور خون میں فیکٹر 8 کو لے جانے میں مدد کرتا ہے۔ یہ مردوں اور خواتین دونوں کو برابر متاثر کرتی ہے۔ عام علامات میں بار بار نکسیر، آسانی سے نیل پڑنا، مسوڑھوں سے خون آنا اور ماہواری میں زیادہ خون آنا شامل ہیں۔ ٹائپ 1 سب سے ہلکی اور عام ہے، ٹائپ 2 کی کئی ذیلی اقسام ہیں، اور ٹائپ 3 نایاب مگر شدید ہے۔",
+          "roman": "Khoon behne ki sab se aam warasati bemari. Yeh von Willebrand factor ki kami ya kharabi ki wajah se hoti hai, jo aik protein hai aur platelets ko aapas mein jorne aur khoon mein Factor 8 ko le jane mein madad karta hai. Yeh mardon aur khawateen dono ko barabar mutasir karti hai. Aam alamaat mein baar baar nakseer, aasani se neel parna, masoorhon se khoon aana aur mahwari mein zyada khoon aana shamil hain. Type 1 sab se halki aur aam hai, Type 2 ki kai zaili qisamein hain, aur Type 3 nayab magar shadeed hai."
+        }
+      },
+      {
+        "name": { "en": "Acquired Hemophilia", "ur": "حاصل شدہ ہیموفیلیا", "roman": "Acquired Hemophilia" },
+        "desc": {
+          "en": "A rare condition that is not inherited. The body's immune system makes antibodies that attack Factor VIII. It can appear in adults, after pregnancy, with autoimmune disease or cancer, or for no known reason, and can cause sudden, serious bleeding that needs urgent medical care.",
+          "ur": "ایک نایاب کیفیت جو وراثت میں نہیں ملتی۔ جسم کا مدافعتی نظام فیکٹر 8 کے خلاف اینٹی باڈیز بنا لیتا ہے۔ یہ بالغ افراد میں، زچگی کے بعد، خود مدافعتی بیماری یا کینسر کے ساتھ، یا بغیر کسی معلوم وجہ کے ہو سکتی ہے اور اچانک شدید خون بہنے کا سبب بن سکتی ہے جس کے لیے فوری طبی امداد ضروری ہے۔",
+          "roman": "Aik nayab kaifiyat jo wirasat mein nahi milti. Jism ka mudafiati nizam Factor 8 ke khilaf antibodies bana leta hai. Yeh baligh afrad mein, zachgi ke baad, khud mudafiati bemari ya cancer ke sath, ya baghair kisi maloom wajah ke ho sakti hai aur achanak shadeed khoon behne ka sabab ban sakti hai jis ke liye fori tibbi imdad zaroori hai."
+        }
+      }
+    ]
+  },
+  "rareFactors": {
+    "title": {
+      "en": "Other Clotting Factor Deficiencies",
+      "ur": "خون جمانے والے دیگر عوامل کی کمی",
+      "roman": "Khoon jamane wale doosre factors ki kami"
+    },
+    "intro": {
+      "en": "Besides Factor VIII and IX, other clotting factors can also be missing or low. These rare factor deficiencies are usually inherited from both parents and affect males and females equally. Bleeding can range from mild to severe and does not always match the factor level, so each person needs an individual plan from a hematologist.",
+      "ur": "فیکٹر 8 اور 9 کے علاوہ خون جمانے والے دوسرے عوامل بھی کم یا غائب ہو سکتے ہیں۔ یہ نایاب کمیاں عموماً دونوں والدین سے ملتی ہیں اور مردوں اور خواتین کو برابر متاثر کرتی ہیں۔ خون بہنا ہلکے سے شدید تک ہو سکتا ہے اور ہمیشہ فیکٹر کی سطح کے مطابق نہیں ہوتا، اس لیے ہر مریض کو ہیماٹالوجسٹ سے اپنا انفرادی علاجی منصوبہ بنوانا چاہیے۔",
+      "roman": "Factor 8 aur 9 ke ilawa khoon jamane wale doosre factors bhi kam ya ghaib ho sakte hain. Yeh nayab kamiyan aam tor par dono walidain se milti hain aur mardon aur khawateen ko barabar mutasir karti hain. Khoon behna halke se shadeed tak ho sakta hai aur hamesha factor ki satah ke mutabiq nahi hota, is liye har mareez ko hematologist se apna infiradi ilaji mansooba banwana chahiye."
+    },
+    "items": [
+      {
+        "name": { "en": "Factor I (Fibrinogen) Deficiency", "ur": "فیکٹر 1 (فائبرینوجن) کی کمی", "roman": "Factor 1 (Fibrinogen) ki kami" },
+        "desc": {
+          "en": "Fibrinogen forms the mesh of a blood clot. It may be absent, low, or not work properly. It can cause bleeding from the umbilical cord at birth, nose and gum bleeding, heavy periods and bleeding after surgery. Some forms can also cause unwanted clots.",
+          "ur": "فائبرینوجن خون کے لوتھڑے کا جال بناتا ہے۔ یہ غائب، کم یا درست کام نہ کرنے والا ہو سکتا ہے۔ اس سے پیدائش کے وقت ناف سے خون بہنا، ناک اور مسوڑھوں سے خون آنا، ماہواری میں زیادہ خون آنا اور آپریشن کے بعد خون بہنا ہو سکتا ہے۔ بعض اقسام میں غیر ضروری لوتھڑے بھی بن سکتے ہیں۔",
+          "roman": "Fibrinogen khoon ke lothre ka jaal banata hai. Yeh ghaib, kam ya durust kaam na karne wala ho sakta hai. Is se paidaish ke waqt naaf se khoon behna, naak aur masoorhon se khoon aana, mahwari mein zyada khoon aana aur operation ke baad khoon behna ho sakta hai. Baaz qisamon mein ghair zaroori lothre bhi ban sakte hain."
+        }
+      },
+      {
+        "name": { "en": "Factor II (Prothrombin) Deficiency", "ur": "فیکٹر 2 (پروتھرومبن) کی کمی", "roman": "Factor 2 (Prothrombin) ki kami" },
+        "desc": {
+          "en": "A very rare deficiency. It can cause nosebleeds, easy bruising, gum bleeding, heavy periods and bleeding after surgery or dental work.",
+          "ur": "ایک انتہائی نایاب کمی۔ اس سے نکسیر، آسانی سے نیل پڑنا، مسوڑھوں سے خون آنا، ماہواری میں زیادہ خون آنا اور آپریشن یا دانت کے علاج کے بعد خون بہنا ہو سکتا ہے۔",
+          "roman": "Aik intehai nayab kami. Is se nakseer, aasani se neel parna, masoorhon se khoon aana, mahwari mein zyada khoon aana aur operation ya dant ke ilaj ke baad khoon behna ho sakta hai."
+        }
+      },
+      {
+        "name": { "en": "Factor V Deficiency", "ur": "فیکٹر 5 کی کمی", "roman": "Factor 5 ki kami" },
+        "desc": {
+          "en": "A rare deficiency, also called parahemophilia. It usually causes nosebleeds, easy bruising, gum bleeding and heavy periods. Joint bleeds are uncommon.",
+          "ur": "ایک نایاب کمی، جسے پیرا ہیموفیلیا بھی کہتے ہیں۔ اس سے عموماً نکسیر، آسانی سے نیل پڑنا، مسوڑھوں سے خون آنا اور ماہواری میں زیادہ خون آنا ہوتا ہے۔ جوڑوں میں خون بہنا کم ہوتا ہے۔",
+          "roman": "Aik nayab kami, jise parahemophilia bhi kehte hain. Is se aam tor par nakseer, aasani se neel parna, masoorhon se khoon aana aur mahwari mein zyada khoon aana hota hai. Jodon mein khoon behna kam hota hai."
+        }
+      },
+      {
+        "name": { "en": "Factor VII Deficiency", "ur": "فیکٹر 7 کی کمی", "roman": "Factor 7 ki kami" },
+        "desc": {
+          "en": "The most common of the rare factor deficiencies. Some people have no symptoms, while others have frequent nosebleeds, gum bleeding and heavy periods. In severe cases it can cause joint bleeds and bleeding in the brain. Bleeding risk does not always match the factor level.",
+          "ur": "نایاب کمیوں میں سب سے عام۔ بعض افراد میں کوئی علامت نہیں ہوتی جبکہ دوسروں کو بار بار نکسیر، مسوڑھوں سے خون آنا اور ماہواری میں زیادہ خون آنا ہو سکتا ہے۔ شدید صورتوں میں جوڑوں اور دماغ میں خون بہہ سکتا ہے۔ خون بہنے کا خطرہ ہمیشہ فیکٹر کی سطح کے مطابق نہیں ہوتا۔",
+          "roman": "Nayab kamiyon mein sab se aam. Baaz afrad mein koi alamat nahi hoti jabke doosron ko baar baar nakseer, masoorhon se khoon aana aur mahwari mein zyada khoon aana ho sakta hai. Shadeed soorton mein jodon aur dimagh mein khoon beh sakta hai. Khoon behne ka khatra hamesha factor ki satah ke mutabiq nahi hota."
+        }
+      },
+      {
+        "name": { "en": "Factor X Deficiency", "ur": "فیکٹر 10 کی کمی", "roman": "Factor 10 ki kami" },
+        "desc": {
+          "en": "A rare deficiency. Severe forms can cause bleeding from the umbilical cord, joint and muscle bleeds, and bleeding in the brain in newborns. Milder forms cause nosebleeds and heavy periods.",
+          "ur": "ایک نایاب کمی۔ شدید صورتوں میں ناف سے خون بہنا، جوڑوں اور پٹھوں میں خون بہنا اور نوزائیدہ بچوں میں دماغ کے اندر خون بہنا ہو سکتا ہے۔ ہلکی صورتوں میں نکسیر اور ماہواری میں زیادہ خون آتا ہے۔",
+          "roman": "Aik nayab kami. Shadeed soorton mein naaf se khoon behna, jodon aur muscles mein khoon behna aur nawzaida bachon mein dimagh ke andar khoon behna ho sakta hai. Halki soorton mein nakseer aur mahwari mein zyada khoon aata hai."
+        }
+      },
+      {
+        "name": { "en": "Factor XIII Deficiency", "ur": "فیکٹر 13 کی کمی", "roman": "Factor 13 ki kami" },
+        "desc": {
+          "en": "A rare deficiency in which a clot forms but is weak and breaks down early. Typical signs are bleeding from the umbilical stump after birth, delayed bleeding after an injury or surgery, slow wound healing and a risk of bleeding in the brain.",
+          "ur": "ایک نایاب کمی جس میں لوتھڑا بنتا تو ہے مگر کمزور ہوتا ہے اور جلدی ٹوٹ جاتا ہے۔ عام علامات میں پیدائش کے بعد ناف سے خون بہنا، چوٹ یا آپریشن کے کچھ دیر بعد خون بہنا، زخم کا دیر سے بھرنا اور دماغ میں خون بہنے کا خطرہ شامل ہیں۔",
+          "roman": "Aik nayab kami jis mein lothra banta to hai magar kamzor hota hai aur jaldi toot jata hai. Aam alamaat mein paidaish ke baad naaf se khoon behna, chot ya operation ke kuch dair baad khoon behna, zakhm ka dair se bharna aur dimagh mein khoon behne ka khatra shamil hain."
+        }
+      }
+    ]
+  },
+  "severity": {
+    "title": {
+      "en": "Severity of Hemophilia A and B",
+      "ur": "ہیموفیلیا اے اور بی کی شدت",
+      "roman": "Hemophilia A aur B ki shiddat"
+    },
+    "items": [
+      {
+        "name": { "en": "Mild (factor level 5–40%)", "ur": "ہلکی (فیکٹر کی سطح 5 سے 40 فیصد)", "roman": "Halki (factor ki satah 5 se 40 fisad)" },
+        "desc": {
+          "en": "Bleeding usually happens only after surgery, dental work or a serious injury. It may go undiagnosed for years.",
+          "ur": "خون عموماً صرف آپریشن، دانت کے علاج یا شدید چوٹ کے بعد بہتا ہے۔ تشخیص برسوں تک نہ ہو سکتی ہے۔",
+          "roman": "Khoon aam tor par sirf operation, dant ke ilaj ya shadeed chot ke baad behta hai. Tashkhees barson tak na ho sakti hai."
+        }
+      },
+      {
+        "name": { "en": "Moderate (factor level 1–5%)", "ur": "درمیانی (فیکٹر کی سطح 1 سے 5 فیصد)", "roman": "Darmiyani (factor ki satah 1 se 5 fisad)" },
+        "desc": {
+          "en": "Bleeding after minor injuries and occasional bleeding into joints or muscles without a clear cause.",
+          "ur": "معمولی چوٹ کے بعد خون بہنا اور کبھی کبھار بغیر کسی واضح وجہ کے جوڑوں یا پٹھوں میں خون بہنا۔",
+          "roman": "Mamooli chot ke baad khoon behna aur kabhi kabhar baghair kisi wazeh wajah ke jodon ya muscles mein khoon behna."
+        }
+      },
+      {
+        "name": { "en": "Severe (factor level below 1%)", "ur": "شدید (فیکٹر کی سطح 1 فیصد سے کم)", "roman": "Shadeed (factor ki satah 1 fisad se kam)" },
+        "desc": {
+          "en": "Frequent bleeding into joints and muscles, often without any clear injury. Without proper care this can lead to permanent joint damage and disability.",
+          "ur": "جوڑوں اور پٹھوں میں بار بار خون بہنا، اکثر بغیر کسی واضح چوٹ کے۔ مناسب دیکھ بھال کے بغیر جوڑ مستقل طور پر خراب ہو سکتے ہیں اور معذوری ہو سکتی ہے۔",
+          "roman": "Jodon aur muscles mein baar baar khoon behna, aksar baghair kisi wazeh chot ke. Munasib dekh bhal ke baghair jorr mustaqil tor par kharab ho sakte hain aur maazoori ho sakti hai."
+        }
+      }
+    ]
+  },
+  "symptoms": {
+    "title": {
+      "en": "Common Symptoms",
+      "ur": "عام علامات",
+      "roman": "Aam alamaat"
+    },
+    "items": [
+      { "en": "Frequent bruising", "ur": "جسم پر نیل پڑنا", "roman": "Jism par neel parna" },
+      { "en": "Prolonged bleeding", "ur": "زیادہ دیر تک خون بہنا", "roman": "Dair tak khoon behna" },
+      { "en": "Joint swelling", "ur": "جوڑوں میں سوجن", "roman": "Joints mein soojan" },
+      { "en": "Muscle pain", "ur": "پٹھوں میں درد", "roman": "Muscles mein dard" },
+      { "en": "Bleeding after injuries", "ur": "چوٹ کے بعد خون بہنا", "roman": "Chot ke baad khoon behna" },
+      { "en": "Frequent nosebleeds", "ur": "بار بار نکسیر پھوٹنا", "roman": "Baar baar nakseer phootna" },
+      { "en": "Bleeding gums", "ur": "مسوڑھوں سے خون آنا", "roman": "Masoorhon se khoon aana" },
+      { "en": "Blood in urine or stool", "ur": "پیشاب یا پاخانے میں خون", "roman": "Peshab ya pakhane mein khoon" }
+    ]
+  },
+  "womenGirls": {
+    "title": {
+      "en": "Women and Girls with Bleeding Disorders",
+      "ur": "خواتین اور بچیوں میں خون بہنے کی بیماریاں",
+      "roman": "Khawateen aur bachiyon mein khoon behne ki bemariyan"
+    },
+    "paragraphs": [
+      {
+        "en": "Hemophilia is often thought of as a condition of males, but women and girls are affected too. A woman can be a hemophilia carrier if her father has hemophilia, or if her mother, sister or other relatives are carriers or have hemophilia. Some carriers have low factor levels and bleed like people with mild hemophilia. In rare cases, a girl can have hemophilia herself.",
+        "ur": "ہیموفیلیا کو عموماً مردوں کی بیماری سمجھا جاتا ہے، لیکن خواتین اور بچیاں بھی متاثر ہوتی ہیں۔ اگر کسی عورت کے والد کو ہیموفیلیا ہو، یا اس کی ماں، بہن یا دوسرے رشتہ دار کیریئر ہوں یا انہیں ہیموفیلیا ہو، تو وہ بھی کیریئر ہو سکتی ہے۔ بعض کیریئرز میں فیکٹر کی سطح کم ہوتی ہے اور انہیں ہلکے ہیموفیلیا کے مریضوں کی طرح خون بہتا ہے۔ نایاب صورتوں میں بچی کو خود ہیموفیلیا ہو سکتا ہے۔",
+        "roman": "Hemophilia ko aam tor par mardon ki bemari samjha jata hai, lekin khawateen aur bachiyan bhi mutasir hoti hain. Agar kisi aurat ke walid ko hemophilia ho, ya us ki maa, behan ya doosre rishtedar carrier hon ya unhein hemophilia ho, to woh bhi carrier ho sakti hai. Baaz carriers mein factor ki satah kam hoti hai aur unhein halke hemophilia ke mareezon ki tarah khoon behta hai. Nayab soorton mein bachi ko khud hemophilia ho sakta hai."
+      },
+      {
+        "en": "Von Willebrand disease and the rare factor deficiencies (such as Factors VII, X and XI) affect females as much as males. In girls and women the signs are often missed or dismissed as a normal heavy period, so diagnosis can be delayed for years.",
+        "ur": "وان ولیبرانڈ بیماری اور نایاب فیکٹر کی کمیاں (جیسے فیکٹر 7، 10 اور 11) مردوں کی طرح خواتین کو بھی متاثر کرتی ہیں۔ بچیوں اور خواتین میں علامات اکثر نظرانداز ہو جاتی ہیں یا انہیں ماہواری کا عام زیادہ خون سمجھ لیا جاتا ہے، اس لیے تشخیص میں برسوں کی تاخیر ہو سکتی ہے۔",
+        "roman": "Von Willebrand disease aur nayab factor ki kamiyan (jaise Factor 7, 10 aur 11) mardon ki tarah khawateen ko bhi mutasir karti hain. Bachiyon aur khawateen mein alamaat aksar nazar andaz ho jati hain ya unhein mahwari ka aam zyada khoon samajh liya jata hai, is liye tashkhees mein barson ki takheer ho sakti hai."
+      },
+      {
+        "en": "When a carrier becomes pregnant, each child has a 1 in 2 chance of inheriting the affected gene. Sons who inherit it may have hemophilia, and daughters who inherit it may be carriers. Genetic counselling and a plan made with a hematologist before and during pregnancy are strongly advised.",
+        "ur": "جب کوئی کیریئر حاملہ ہوتی ہے تو ہر بچے میں متاثرہ جین منتقل ہونے کا امکان دو میں سے ایک ہوتا ہے۔ جن بیٹوں کو یہ جین ملے انہیں ہیموفیلیا ہو سکتا ہے، اور جن بیٹیوں کو ملے وہ کیریئر ہو سکتی ہیں۔ حمل سے پہلے اور دوران حمل جینیاتی مشاورت اور ہیماٹالوجسٹ کے ساتھ منصوبہ بندی کی سختی سے سفارش کی جاتی ہے۔",
+        "roman": "Jab koi carrier hamila hoti hai to har bachay mein mutasira gene muntaqil hone ka imkan do mein se aik hota hai. Jin beton ko yeh gene mile unhein hemophilia ho sakta hai, aur jin betiyon ko mile woh carrier ho sakti hain. Haml se pehle aur dauran-e-haml genetic mushawarat aur hematologist ke sath mansooba bandi ki sakhti se sifarish ki jati hai."
+      }
+    ],
+    "problemsTitle": {
+      "en": "Common Problems in Women and Girls",
+      "ur": "خواتین اور بچیوں میں عام مسائل",
+      "roman": "Khawateen aur bachiyon mein aam masail"
+    },
+    "problems": [
+      {
+        "en": "Heavy periods: soaking a pad or tampon every 1–2 hours, passing clots larger than a coin, or periods lasting longer than 7 days",
+        "ur": "ماہواری میں بہت زیادہ خون: ہر 1 سے 2 گھنٹے میں پیڈ بھر جانا، سکے سے بڑے لوتھڑے آنا، یا ماہواری کا 7 دن سے زیادہ جاری رہنا",
+        "roman": "Mahwari mein bohat zyada khoon: har 1 se 2 ghantay mein pad bhar jana, sikke se bare lothre aana, ya mahwari ka 7 din se zyada jari rehna"
+      },
+      {
+        "en": "Iron deficiency and anaemia, causing tiredness, dizziness and pale skin",
+        "ur": "آئرن کی کمی اور خون کی کمی (اینیمیا)، جس سے تھکن، چکر اور جلد کا پیلا پن ہوتا ہے",
+        "roman": "Iron ki kami aur khoon ki kami (anaemia), jis se thakan, chakkar aur jild ka peela pan hota hai"
+      },
+      {
+        "en": "Easy bruising, frequent nosebleeds and bleeding gums",
+        "ur": "آسانی سے نیل پڑنا، بار بار نکسیر پھوٹنا اور مسوڑھوں سے خون آنا",
+        "roman": "Aasani se neel parna, baar baar nakseer phootna aur masoorhon se khoon aana"
+      },
+      {
+        "en": "Long bleeding after dental work, surgery or injury",
+        "ur": "دانت کے علاج، آپریشن یا چوٹ کے بعد دیر تک خون بہنا",
+        "roman": "Dant ke ilaj, operation ya chot ke baad dair tak khoon behna"
+      },
+      {
+        "en": "Bleeding at ovulation or from ovarian cysts, which can cause pelvic pain",
+        "ur": "بیضہ بننے کے وقت یا اووری کی سسٹ سے خون بہنا، جس سے پیڑو میں درد ہو سکتا ہے",
+        "roman": "Baiza banne ke waqt ya ovary ki cyst se khoon behna, jis se pairo mein dard ho sakta hai"
+      },
+      {
+        "en": "Bleeding during pregnancy or miscarriage, and heavy bleeding after childbirth",
+        "ur": "حمل یا اسقاط کے دوران خون بہنا اور زچگی کے بعد بہت زیادہ خون بہنا",
+        "roman": "Haml ya isqat ke dauran khoon behna aur zachgi ke baad bohat zyada khoon behna"
+      },
+      {
+        "en": "Joint or muscle bleeds, which are less common but can happen in carriers with low factor levels",
+        "ur": "جوڑوں یا پٹھوں میں خون بہنا، جو کم عام ہے مگر کم فیکٹر والی کیریئرز میں ہو سکتا ہے",
+        "roman": "Jodon ya muscles mein khoon behna, jo kam aam hai magar kam factor wali carriers mein ho sakta hai"
+      }
+    ],
+    "seekHelpTitle": {
+      "en": "When to see a hematologist",
+      "ur": "ہیماٹالوجسٹ سے کب ملیں",
+      "roman": "Hematologist se kab milein"
+    },
+    "seekHelp": [
+      {
+        "en": "Periods have been very heavy since the first period",
+        "ur": "پہلی ماہواری سے ہی خون بہت زیادہ آ رہا ہو",
+        "roman": "Pehli mahwari se hi khoon bohat zyada aa raha ho"
+      },
+      {
+        "en": "A father, brother, uncle or other relative has hemophilia or another bleeding disorder",
+        "ur": "والد، بھائی، چچا یا کسی اور رشتہ دار کو ہیموفیلیا یا خون بہنے کی کوئی اور بیماری ہو",
+        "roman": "Walid, bhai, chacha ya kisi aur rishtedar ko hemophilia ya khoon behne ki koi aur bemari ho"
+      },
+      {
+        "en": "Anaemia or low iron with no clear cause",
+        "ur": "خون یا آئرن کی کمی جس کی کوئی واضح وجہ نہ ہو",
+        "roman": "Khoon ya iron ki kami jis ki koi wazeh wajah na ho"
+      },
+      {
+        "en": "Bleeding that lasts too long after dental work, surgery or childbirth",
+        "ur": "دانت کے علاج، آپریشن یا زچگی کے بعد خون ضرورت سے زیادہ دیر تک بہنا",
+        "roman": "Dant ke ilaj, operation ya zachgi ke baad khoon zaroorat se zyada dair tak behna"
+      },
+      {
+        "en": "Planning a pregnancy and you may be a carrier",
+        "ur": "حمل کی منصوبہ بندی ہو اور آپ کیریئر ہو سکتی ہوں",
+        "roman": "Haml ki mansooba bandi ho aur aap carrier ho sakti hon"
+      }
+    ],
+    "note": {
+      "en": "People with bleeding disorders should not take aspirin or anti-inflammatory painkillers such as ibuprofen unless a doctor advises it, because they can increase bleeding.",
+      "ur": "خون بہنے کی بیماری والے افراد ڈاکٹر کے مشورے کے بغیر اسپرین یا آئبوپروفین جیسی سوزش کم کرنے والی دردکش ادویات استعمال نہ کریں، کیونکہ ان سے خون بہنا بڑھ سکتا ہے۔",
+      "roman": "Khoon behne ki bemari wale afrad doctor ke mashwaray ke baghair aspirin ya ibuprofen jaisi sozish kam karne wali dardkush adwiyat istemal na karein, kyunke in se khoon behna barh sakta hai."
+    }
+  },
+  "disclaimer": {
+    "en": "This information is for awareness only and is not a substitute for medical advice. Please consult a qualified doctor or hematologist for diagnosis and treatment.",
+    "ur": "یہ معلومات صرف آگاہی کے لیے ہیں اور طبی مشورے کا متبادل نہیں۔ تشخیص اور علاج کے لیے کسی مستند ڈاکٹر یا ہیماٹالوجسٹ سے رجوع کریں۔",
+    "roman": "Yeh maloomat sirf awareness ke liye hain aur tibbi mashwaray ka mutabadil nahi. Tashkhees aur ilaj ke liye kisi mustanad doctor ya hematologist se rujoo karein."
+  }
+}

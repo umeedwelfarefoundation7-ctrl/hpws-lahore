@@ -14,18 +14,18 @@
       }
     },
     {
-         "image": "/main1.jpg",
-      "headline": {
-        "en": "Care and guidance for patients and families",
-        "ur": "مریضوں اور خاندانوں کے لیے دیکھ بھال اور رہنمائی",
-        "roman": "Mareezon aur khandanon ke liye care aur rehnumai"
-      },
-      "sub": {
-        "en": "Information in English, Urdu and Roman Urdu so everyone can understand.",
-        "ur": "معلومات انگریزی، اردو اور رومن اردو میں تاکہ سب سمجھ سکیں۔",
-        "roman": "Maloomat English, Urdu aur Roman Urdu mein taake sab samajh saken."
-      }
-    },
+  "image": "/main1.jpg",
+  "headline": {
+    "en": "Free treatment access through a non-profit charitable organization",
+    "ur": "غیر منافع بخش فلاحی تنظیم کے ذریعے مفت علاج تک رسائی",
+    "roman": "Ghair munafa bakhsh falahi tanzeem ke zariye muft ilaaj tak rasai"
+  },
+  "sub": {
+    "en": "Helping patients and families reach free treatment, with information in English, Urdu and Roman Urdu so everyone can understand.",
+    "ur": "مریضوں اور خاندانوں کو مفت علاج تک پہنچنے میں مدد، معلومات انگریزی، اردو اور رومن اردو میں تاکہ سب سمجھ سکیں۔",
+    "roman": "Mareezon aur khandanon ko muft ilaaj tak pohanchne mein madad, maloomat English, Urdu aur Roman Urdu mein taake sab samajh saken."
+  }
+},
     {
          "image": "/main2.jpg",
       "headline": {

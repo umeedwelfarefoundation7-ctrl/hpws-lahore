@@ -44,7 +44,10 @@ export default function HomeSections() {
     <div dir={dir}>
       {/* Services */}
       <Section>
-        <SectionHeading eyebrow="HPWS" title={t("nav_services")} />
+        <SectionHeading
+          eyebrow="Access for All with HPWS"
+          title={t("nav_services")}
+        />
         <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
           {services.map((s, i) => (
             <Reveal key={s.href} delay={i * 0.05}>

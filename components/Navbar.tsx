@@ -1,11 +1,11 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import Link from "next/link";
+import Image from "next/image";
 import { usePathname } from "next/navigation";
 import { ChevronDown, Heart, Menu, X } from "lucide-react";
 import { cn } from "@/lib/cn";
-import { site } from "@/data/site";
 import type { UIKey } from "@/data/ui";
 import { useDonation } from "./DonationContext";
 import { useT } from "./useT";
@@ -13,7 +13,6 @@ import ThemeToggle from "./ThemeToggle";
 import LanguageSwitcher from "./LanguageSwitcher";
 import Button from "./ui/Button";
 import Container from "./ui/Container";
-import Image from "next/image";
 
 interface NavItem {
   href: string;
@@ -23,10 +22,7 @@ interface NavItem {
 
 const NAV: NavItem[] = [
   { href: "/", key: "nav_home" },
-  {
-    href: "/about",
-    key: "nav_about",
-  },
+  { href: "/about", key: "nav_about" },
   { href: "/hemophilia", key: "nav_hemophilia" },
   {
     href: "/emergency",
@@ -53,49 +49,98 @@ export default function Navbar() {
   const isActive = (href: string) =>
     href === "/" ? pathname === "/" : pathname.startsWith(href);
 
+  const isItemActive = (item: NavItem) =>
+    item.children
+      ? item.children.some((c) => isActive(c.href))
+      : isActive(item.href);
+
+  const closeMenu = () => {
+    setMobileOpen(false);
+    setOpenGroup(null);
+  };
+
+  // Close menu on route change
+  useEffect(() => {
+    closeMenu();
+  }, [pathname]);
+
+  // Lock body scroll while menu is open
+  useEffect(() => {
+    document.body.style.overflow = mobileOpen ? "hidden" : "";
+    return () => {
+      document.body.style.overflow = "";
+    };
+  }, [mobileOpen]);
+
+  // Close on Escape, and when resizing up to desktop layout (xl = 1280px)
+  useEffect(() => {
+    if (!mobileOpen) return;
+    const onKey = (e: KeyboardEvent) => e.key === "Escape" && closeMenu();
+    const mq = window.matchMedia("(min-width: 1280px)");
+    const onChange = () => mq.matches && closeMenu();
+    window.addEventListener("keydown", onKey);
+    mq.addEventListener("change", onChange);
+    return () => {
+      window.removeEventListener("keydown", onKey);
+      mq.removeEventListener("change", onChange);
+    };
+  }, [mobileOpen]);
+
   return (
     <header className="sticky top-0 z-40 border-b border-app bg-surface/90 backdrop-blur supports-[backdrop-filter]:bg-surface/80">
       <Container>
         <nav
-          className="flex h-18 items-center justify-between gap-3"
+          className="flex h-16 items-center justify-between gap-2 sm:gap-3 md:h-[72px]"
           aria-label="Primary"
         >
           <Link
             href="/"
-            className="inline-flex items-center gap-2 rounded-lg px-2 py-1 font-bold text-body transition dark:border dark:border-white/35 dark:bg-white/75 dark:backdrop-blur-md dark:shadow-sm"
+            className="inline-flex shrink-0 items-center gap-2 rounded-lg px-1 py-1 font-bold text-body transition sm:px-2 dark:border dark:border-white/35 dark:bg-white/75 dark:shadow-sm dark:backdrop-blur-md"
           >
             <Image
               src="/logo.png"
               alt="Logo"
               width={150}
               height={150}
-              className="h-14 w-auto object-contain"
-              unoptimized={true}
+              className="h-10 w-auto object-contain sm:h-12 md:h-14"
+              unoptimized
+              priority
             />
           </Link>
 
           {/* Desktop links */}
-          <ul className="hidden items-center gap-0.5 xl:flex">
+          <ul className="hidden min-w-0 items-center gap-0 xl:flex 2xl:gap-0.5">
             {NAV.map((item) =>
               item.children ? (
-                <li key={item.key} className="relative group">
+                <li key={item.key} className="group relative">
                   <button
+                    type="button"
+                    aria-haspopup="true"
                     className={cn(
-                      "inline-flex items-center gap-1 rounded-full px-3 py-2 text-sm font-medium transition",
-                      isActive(item.href)
+                      "inline-flex items-center gap-1 whitespace-nowrap rounded-full px-2.5 py-2 text-sm font-medium transition 2xl:px-3",
+                      isItemActive(item)
                         ? "bg-coral text-crimson-700"
                         : "text-body hover:bg-surface-2",
                     )}
                   >
                     {t(item.key)}
-                    <ChevronDown className="h-4 w-4" aria-hidden="true" />
+                    <ChevronDown
+                      className="h-4 w-4 transition group-hover:rotate-180 group-focus-within:rotate-180"
+                      aria-hidden="true"
+                    />
                   </button>
                   <ul className="invisible absolute start-0 top-full z-50 min-w-52 rounded-xl border border-app bg-surface p-1.5 opacity-0 shadow-lg transition group-hover:visible group-hover:opacity-100 group-focus-within:visible group-focus-within:opacity-100">
                     {item.children.map((c) => (
                       <li key={c.href}>
                         <Link
                           href={c.href}
-                          className="block rounded-lg px-3 py-2 text-sm text-body hover:bg-surface-2"
+                          aria-current={isActive(c.href) ? "page" : undefined}
+                          className={cn(
+                            "block rounded-lg px-3 py-2 text-sm hover:bg-surface-2",
+                            isActive(c.href)
+                              ? "font-semibold text-crimson-700"
+                              : "text-body",
+                          )}
                         >
                           {t(c.key)}
                         </Link>
@@ -109,7 +154,7 @@ export default function Navbar() {
                     href={item.href}
                     aria-current={isActive(item.href) ? "page" : undefined}
                     className={cn(
-                      "rounded-full px-3 py-2 text-sm font-medium transition",
+                      "whitespace-nowrap rounded-full px-2.5 py-2 text-sm font-medium transition 2xl:px-3",
                       isActive(item.href)
                         ? "bg-coral text-crimson-700"
                         : "text-body hover:bg-surface-2",
@@ -122,8 +167,10 @@ export default function Navbar() {
             )}
           </ul>
 
-          <div className="flex items-center gap-2">
-            <LanguageSwitcher className="hidden md:inline-flex" />
+          <div className="flex shrink-0 items-center gap-1.5 sm:gap-2">
+            <div className="hidden md:flex">
+              <LanguageSwitcher />
+            </div>
             <ThemeToggle />
             <Button
               size="sm"
@@ -134,9 +181,10 @@ export default function Navbar() {
             </Button>
             <button
               type="button"
-              className="inline-flex h-10 w-10 items-center justify-center rounded-full border border-app bg-surface text-body xl:hidden"
+              className="inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-full border border-app bg-surface text-body xl:hidden"
               aria-label={mobileOpen ? "Close menu" : "Open menu"}
               aria-expanded={mobileOpen}
+              aria-controls="mobile-menu"
               onClick={() => setMobileOpen((v) => !v)}
             >
               {mobileOpen ? (
@@ -149,25 +197,41 @@ export default function Navbar() {
         </nav>
       </Container>
 
-      {/* Mobile menu */}
+      {/* Mobile / tablet menu */}
       {mobileOpen && (
-        <div className="border-t border-app bg-surface xl:hidden">
-          <Container className="py-4">
-            <div className="mb-3 flex justify-center">
+        <div
+          id="mobile-menu"
+          className="max-h-[calc(100dvh-4rem)] overflow-x-hidden overflow-y-auto overscroll-contain border-t border-app bg-surface md:max-h-[calc(100dvh-72px)] xl:hidden"
+        >
+          <Container className="pb-[max(1rem,env(safe-area-inset-bottom))] pt-4">
+            {/* Language switcher lives here below xl */}
+            <div className="mb-3 flex max-w-full flex-wrap justify-center gap-2 border-b border-app pb-3">
               <LanguageSwitcher />
             </div>
-            <ul className="flex flex-col gap-1">
+
+            {/* Single column on phones, two columns on tablets */}
+            <ul className="grid grid-cols-1 gap-1 md:grid-cols-2 md:gap-x-4">
               {NAV.map((item) => (
-                <li key={item.key}>
+                <li
+                  key={item.key}
+                  className={cn(item.children && "md:col-span-2")}
+                >
                   {item.children ? (
                     <>
                       <button
+                        type="button"
+                        aria-expanded={openGroup === item.key}
                         onClick={() =>
                           setOpenGroup((g) =>
                             g === item.key ? null : item.key,
                           )
                         }
-                        className="flex w-full items-center justify-between rounded-lg px-3 py-2.5 text-sm font-medium text-body hover:bg-surface-2"
+                        className={cn(
+                          "flex min-h-11 w-full items-center justify-between gap-2 break-words text-start rounded-lg px-3 py-2.5 text-sm font-medium hover:bg-surface-2",
+                          isItemActive(item)
+                            ? "bg-coral text-crimson-700"
+                            : "text-body",
+                        )}
                       >
                         {t(item.key)}
                         <ChevronDown
@@ -175,16 +239,25 @@ export default function Navbar() {
                             "h-4 w-4 transition",
                             openGroup === item.key && "rotate-180",
                           )}
+                          aria-hidden="true"
                         />
                       </button>
                       {openGroup === item.key && (
-                        <ul className="ms-3 border-s border-app ps-2">
+                        <ul className="ms-3 mt-1 grid grid-cols-1 gap-1 border-s border-app ps-2 sm:grid-cols-2">
                           {item.children.map((c) => (
                             <li key={c.href}>
                               <Link
                                 href={c.href}
-                                onClick={() => setMobileOpen(false)}
-                                className="block rounded-lg px-3 py-2 text-sm text-body hover:bg-surface-2"
+                                onClick={closeMenu}
+                                aria-current={
+                                  isActive(c.href) ? "page" : undefined
+                                }
+                                className={cn(
+                                  "block min-h-11 break-words rounded-lg px-3 py-2.5 text-sm hover:bg-surface-2",
+                                  isActive(c.href)
+                                    ? "font-semibold text-crimson-700"
+                                    : "text-body",
+                                )}
                               >
                                 {t(c.key)}
                               </Link>
@@ -196,9 +269,10 @@ export default function Navbar() {
                   ) : (
                     <Link
                       href={item.href}
-                      onClick={() => setMobileOpen(false)}
+                      onClick={closeMenu}
+                      aria-current={isActive(item.href) ? "page" : undefined}
                       className={cn(
-                        "block rounded-lg px-3 py-2.5 text-sm font-medium transition",
+                        "block min-h-11 break-words rounded-lg px-3 py-2.5 text-sm font-medium transition",
                         isActive(item.href)
                           ? "bg-coral text-crimson-700"
                           : "text-body hover:bg-surface-2",
@@ -210,10 +284,12 @@ export default function Navbar() {
                 </li>
               ))}
             </ul>
+
+            {/* Donate button is hidden in the top bar below sm */}
             <Button
-              className="mt-4 w-full"
+              className="mt-4 w-full sm:hidden"
               onClick={() => {
-                setMobileOpen(false);
+                closeMenu();
                 open("general");
               }}
             >

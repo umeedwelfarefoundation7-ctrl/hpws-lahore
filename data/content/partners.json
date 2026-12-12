@@ -3,7 +3,7 @@
     "slug": "wfh",
     "name": "World Federation of Hemophilia (WFH)",
     "logo": "/wfh.webp",
-     "photo":"",
+     "photo":"/wfhg.jpg",
     "tagline": {
       "en": "A global network working for people with hemophilia and other inherited bleeding disorders",
       "ur": "ہیموفیلیا اور دیگر موروثی خون بہنے کے امراض کے مریضوں کے لیے کام کرنے والا عالمی نیٹ ورک",
@@ -43,8 +43,8 @@
     "slug": "save-one-life",
     "name": "Save One Life",
     "website": "https://saveonelife.net/",
-    "logo": "/save.png",
-    "photo":"",
+    "logo": "/save.jpg",
+    "photo":"/saveone.jpg",
     "tagline": {
       "en": "Financial support for registered patients",
       "ur": "رجسٹرڈ مریضوں کے لیے مالی معاونت",
